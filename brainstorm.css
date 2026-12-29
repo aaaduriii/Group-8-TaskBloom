@@ -1,0 +1,249 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #faf7fc, #fce7f3);
+    color: #57416f;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.brainstorm-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #65438f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brainstorm-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brainstorm-header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.brainstorm-header p {
+    color: #806b91;
+    line-height: 1.6;
+}
+
+.brainstorm-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(87, 65, 111, 0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.brainstorm-card h2 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.brainstorm-card label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.brainstorm-card input,
+.brainstorm-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dfd2eb;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background: #fdfbff;
+    color: #57416f;
+}
+
+.brainstorm-card textarea {
+    resize: vertical;
+}
+
+.brainstorm-card input:focus,
+.brainstorm-card textarea:focus {
+    outline: none;
+    border-color: #9b75c5;
+    box-shadow: 0 0 0 3px rgba(155, 117, 197, 0.12);
+}
+
+#saveBrainstorm {
+    margin-top: 12px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #7952a3;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#saveBrainstorm:hover {
+    background: #65438f;
+}
+
+#saveBrainstorm:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#brainstormMessage {
+    min-height: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .brainstorm-card {
+        padding: 22px;
+    }
+
+    .brainstorm-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* Bubu AI Section */
+
+.bubu-card {
+    background: linear-gradient(135deg, #f2eaff, #fff0f6);
+    padding: 28px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(87, 65, 111, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.bubu-card h2 {
+    color: #65438f;
+    font-size: 24px;
+}
+
+.bubu-card p {
+    color: #806b91;
+}
+
+.bubu-card label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.bubu-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dfd2eb;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+}
+
+#bubuGenerate {
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #7952a3;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#bubuGenerate:hover {
+    background: #65438f;
+}
+
+#bubuResults {
+    color: #57416f;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+/* ==================================
+   Saved Brainstorming Sessions
+================================== */
+
+.brainstorm-card:has(#savedBrainstormSessions) {
+    display: block;
+    margin-top: 30px;
+}
+
+.brainstorm-card:has(#savedBrainstormSessions) h2 {
+    color: #65438f;
+    margin-bottom: 20px;
+}
+
+#savedBrainstormSessions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.saved-brainstorm-item {
+    display: block;
+    width: 100%;
+    padding: 22px;
+    background: linear-gradient(135deg, #fff8fc, #f5efff);
+    border: 1px solid #eadcf5;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(100, 67, 143, 0.10);
+    overflow-wrap: anywhere;
+    transition: 0.25s ease;
+}
+
+.saved-brainstorm-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(100, 67, 143, 0.15);
+}
+
+.saved-brainstorm-item h3 {
+    color: #65438f;
+    font-size: 19px;
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eadcf5;
+}
+
+.saved-brainstorm-item p {
+    color: #675675;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.saved-brainstorm-item p:first-of-type {
+    color: #49345f;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    #savedBrainstormSessions {
+        grid-template-columns: 1fr;
+    }
+}

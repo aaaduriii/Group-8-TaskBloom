@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Class Routine | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="student.html" class="back-home">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="feature-main">
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE ACADEMIC SPACE ✨
+                </p>
+
+                <h1>My Class Routine 🏫</h1>
+
+                <p>
+                    A little organization makes learning easier.
+                </p>
+
+                <p class="welcome-motivation">
+
+                    Stay organized,
+                    <span id="routineStudentName">Student</span>! ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                🎓🌷
+            </div>
+
+        </section>
+
+
+        <!-- 3. CLASS STATISTICS -->
+
+        <section class="planner-stats">
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Total Weekly Classes</h3>
+
+                <p id="totalClasses">0</p>
+
+            </article>
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">🏫</div>
+
+                <h3>Today's Classes</h3>
+
+                <p id="todayClassCount">0</p>
+
+            </article>
+
+            <article class="dashboard-stat mint-card">
+
+                <div class="stat-icon">⏳</div>
+
+                <h3>Weekly Class Hours</h3>
+
+                <p id="weeklyClassHours">0h</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. NEXT CLASS -->
+
+        <section class="next-class-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    UPCOMING CLASS
+                </p>
+
+                <h2 id="nextClassSubject">
+                    No upcoming class
+                </h2>
+
+                <p id="nextClassDetails">
+                    Add your class routine to get started.
+                </p>
+
+            </div>
+
+            <div class="next-class-icon">
+                🔔
+            </div>
+
+        </section>
+
+
+        <!-- 5. ADD CLASS FORM -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2 id="classFormTitle">
+                    Add a New Class 🌸
+                </h2>
+
+                <p>
+                    Create your weekly academic schedule.
+                </p>
+
+            </div>
+
+
+            <form id="classForm" class="planner-form">
+
+                <!-- Subject Name -->
+
+                <div class="form-group">
+
+                    <label for="classSubject">
+                        Subject Name
+                    </label>
+
+                    <input type="text"
+                           id="classSubject"
+                           placeholder="Example: Web Technology"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- Course Code -->
+
+                <div class="form-group">
+
+                    <label for="courseCode">
+                        Course Code
+                    </label>
+
+                    <input type="text"
+                           id="courseCode"
+                           placeholder="Example: CSE 3101"
+                           maxlength="30">
+
+                </div>
+
+
+                <!-- Teacher Name -->
+
+                <div class="form-group">
+
+                    <label for="teacherName">
+                        Teacher Name
+                    </label>
+
+                    <input type="text"
+                           id="teacherName"
+                           placeholder="Enter teacher's name"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- Class Day -->
+
+                <div class="form-group">
+
+                    <label for="classDay">
+                        Class Day
+                    </label>
+
+                    <select id="classDay" required>
+
+                        <option value="">
+                            Select Day
+                        </option>
+
+                        <option value="Saturday">
+                            Saturday
+                        </option>
+
+                        <option value="Sunday">
+                            Sunday
+                        </option>
+
+                        <option value="Monday">
+                            Monday
+                        </option>
+
+                        <option value="Tuesday">
+                            Tuesday
+                        </option>
+
+                        <option value="Wednesday">
+                            Wednesday
+                        </option>
+
+                        <option value="Thursday">
+                            Thursday
+                        </option>
+
+                        <option value="Friday">
+                            Friday
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Starting Time -->
+
+                <div class="form-group">
+
+                    <label for="classStartTime">
+                        Starting Time
+                    </label>
+
+                    <input type="time"
+                           id="classStartTime"
+                           required>
+
+                </div>
+
+
+                <!-- Ending Time -->
+
+                <div class="form-group">
+
+                    <label for="classEndTime">
+                        Ending Time
+                    </label>
+
+                    <input type="time"
+                           id="classEndTime"
+                           required>
+
+                </div>
+
+
+                <!-- Room Number -->
+
+                <div class="form-group">
+
+                    <label for="roomNumber">
+                        Room Number
+                    </label>
+
+                    <input type="text"
+                           id="roomNumber"
+                           placeholder="Example: Room 302"
+                           maxlength="50">
+
+                </div>
+
+
+                <!-- Class Type -->
+
+                <div class="form-group">
+
+                    <label for="classType">
+                        Class Type
+                    </label>
+
+                    <select id="classType">
+
+                        <option value="Lecture">
+                            Lecture
+                        </option>
+
+                        <option value="Lab">
+                            Lab
+                        </option>
+
+                        <option value="Tutorial">
+                            Tutorial
+                        </option>
+
+                        <option value="Online">
+                            Online Class
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Class Notes -->
+
+                <div class="form-group full-width">
+
+                    <label for="classNotes">
+                        Additional Notes
+                    </label>
+
+                    <textarea id="classNotes"
+                              rows="3"
+                              maxlength="500"
+                              placeholder="Write additional class information"></textarea>
+
+                </div>
+
+
+                <!-- Form Buttons -->
+
+                <div class="planner-actions full-width">
+
+                    <button type="submit"
+                            id="saveClassBtn"
+                            class="btn btn-primary"
+                            disabled>
+
+                        + Add Class
+
+                    </button>
+
+                    <button type="button"
+                            id="cancelClassEdit"
+                            class="btn btn-outline"
+                            hidden>
+
+                        Cancel Edit
+
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <p id="classMessage"
+               class="dashboard-message"
+               aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- 6. TODAY'S CLASSES -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Today's Classes 🌸</h2>
+
+                <p id="todayRoutineDate"></p>
+
+            </div>
+
+            <div id="todayRoutineList"
+                 class="class-routine-list">
+            </div>
+
+        </section>
+
+
+        <!-- 7. WEEKLY CLASS SCHEDULE -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Weekly Class Schedule 📅</h2>
+
+                <p>
+                    View and manage your weekly classes.
+                </p>
+
+            </div>
+
+
+            <!-- Day Filter Buttons -->
+
+            <div class="routine-day-tabs">
+
+                <button type="button"
+                        class="day-tab active"
+                        data-day="all">
+
+                    All Days
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Saturday">
+
+                    Sat
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Sunday">
+
+                    Sun
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Monday">
+
+                    Mon
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Tuesday">
+
+                    Tue
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Wednesday">
+
+                    Wed
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Thursday">
+
+                    Thu
+
+                </button>
+
+                <button type="button"
+                        class="day-tab"
+                        data-day="Friday">
+
+                    Fri
+
+                </button>
+
+            </div>
+
+
+            <!-- JavaScript displays class schedule -->
+
+            <div id="weeklyRoutineList"></div>
+
+        </section>
+
+
+        <!-- 8. PAGE NAVIGATION -->
+
+        <section class="study-progress-link">
+
+            <h2>Make every class count! 📚</h2>
+
+            <p>
+                Stay prepared, stay focused and keep learning.
+            </p>
+
+            <div class="timer-navigation">
+
+                <a href="study-planner.html"
+                   class="btn btn-primary">
+
+                    Study Planner
+
+                </a>
+
+                <a href="study-progress.html"
+                   class="btn btn-outline">
+
+                    Study Progress
+
+                </a>
+
+                <a href="student.html"
+                   class="btn btn-outline">
+
+                    Dashboard
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 9. FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Plan. Learn. Grow. Bloom.</p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="class-routine.js"></script>
+
+</body>
+
+</html>
