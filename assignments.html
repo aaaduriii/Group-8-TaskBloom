@@ -1,0 +1,599 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment Tracker | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="student.html" class="back-home">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="feature-main">
+
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE ACADEMIC SPACE ✨
+                </p>
+
+                <h1>My Assignment Tracker 📋</h1>
+
+                <p>
+                    Stay organized and never miss a deadline.
+                </p>
+
+                <p class="welcome-motivation">
+
+                    Keep going,
+                    <span id="assignmentStudentName">
+                        Student
+                    </span>! ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                📝🌷
+            </div>
+
+        </section>
+
+
+        <!-- 3. ASSIGNMENT STATISTICS -->
+
+        <section class="stats-container">
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📋</div>
+
+                <h3>Total Assignments</h3>
+
+                <p id="totalAssignments">0</p>
+
+            </article>
+
+
+            <article class="dashboard-stat mint-card">
+
+                <div class="stat-icon">✅</div>
+
+                <h3>Completed</h3>
+
+                <p id="completedAssignments">0</p>
+
+            </article>
+
+
+            <article class="dashboard-stat cream-card">
+
+                <div class="stat-icon">⏳</div>
+
+                <h3>Pending & In Progress</h3>
+
+                <p id="activeAssignments">0</p>
+
+            </article>
+
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">⚠️</div>
+
+                <h3>Overdue</h3>
+
+                <p id="overdueAssignments">0</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. ASSIGNMENT PROGRESS -->
+
+        <section class="dashboard-card">
+
+            <h2>Assignment Completion Progress 📈</h2>
+
+            <div class="study-overview">
+
+                <div>
+
+                    <h3 id="assignmentPercentage">
+                        0%
+                    </h3>
+
+                    <p id="assignmentProgressText">
+
+                        0 of 0 assignments completed
+
+                    </p>
+
+                </div>
+
+                <div class="study-overview-icon">
+                    🌱
+                </div>
+
+            </div>
+
+            <progress id="assignmentProgressBar"
+                      class="study-progress-bar"
+                      value="0"
+                      max="100">
+
+            </progress>
+
+        </section>
+
+
+        <!-- 5. UPCOMING DEADLINE -->
+
+        <section class="assignment-deadline-banner">
+
+            <div>
+
+                <p class="small-heading">
+
+                    UPCOMING DEADLINE
+
+                </p>
+
+                <h2 id="upcomingAssignment">
+
+                    No upcoming assignments
+
+                </h2>
+
+                <p id="upcomingDeadline">
+
+                    Add your assignments to get started.
+
+                </p>
+
+            </div>
+
+            <div class="deadline-banner-icon">
+                ⏰
+            </div>
+
+        </section>
+
+
+        <!-- 6. ADD ASSIGNMENT FORM -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2 id="assignmentFormTitle">
+
+                    Add a New Assignment 🌸
+
+                </h2>
+
+                <p>
+                    Plan your assignments and submissions.
+                </p>
+
+            </div>
+
+
+            <form id="assignmentForm"
+                  class="planner-form">
+
+
+                <!-- Assignment Name -->
+
+                <div class="form-group">
+
+                    <label for="assignmentName">
+
+                        Assignment Name
+
+                    </label>
+
+                    <input type="text"
+                           id="assignmentName"
+                           placeholder="Example: Assignment 01"
+                           maxlength="150"
+                           required>
+
+                </div>
+
+
+                <!-- Subject Name -->
+
+                <div class="form-group">
+
+                    <label for="assignmentSubject">
+
+                        Subject Name
+
+                    </label>
+
+                    <input type="text"
+                           id="assignmentSubject"
+                           placeholder="Example: Web Technology"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- Course Code -->
+
+                <div class="form-group">
+
+                    <label for="assignmentCourseCode">
+
+                        Course Code
+
+                    </label>
+
+                    <input type="text"
+                           id="assignmentCourseCode"
+                           placeholder="Example: CSE 3101"
+                           maxlength="30">
+
+                </div>
+
+
+                <!-- Deadline -->
+
+                <div class="form-group">
+
+                    <label for="assignmentDeadline">
+
+                        Submission Deadline
+
+                    </label>
+
+                    <input type="date"
+                           id="assignmentDeadline"
+                           required>
+
+                </div>
+
+
+                <!-- Priority -->
+
+                <div class="form-group">
+
+                    <label for="assignmentPriority">
+
+                        Priority
+
+                    </label>
+
+                    <select id="assignmentPriority">
+
+                        <option value="low">
+
+                            Low
+
+                        </option>
+
+                        <option value="medium" selected>
+
+                            Medium
+
+                        </option>
+
+                        <option value="high">
+
+                            High
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Assignment Status -->
+
+                <div class="form-group">
+
+                    <label for="assignmentStatus">
+
+                        Status
+
+                    </label>
+
+                    <select id="assignmentStatus">
+
+                        <option value="pending">
+
+                            Pending
+
+                        </option>
+
+                        <option value="in-progress">
+
+                            In Progress
+
+                        </option>
+
+                        <option value="completed">
+
+                            Completed
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="form-group full-width">
+
+                    <label for="assignmentDescription">
+
+                        Assignment Description
+
+                    </label>
+
+                    <textarea id="assignmentDescription"
+                              rows="4"
+                              maxlength="1000"
+                              placeholder="Write assignment details..."></textarea>
+
+                </div>
+
+
+                <!-- Form Buttons -->
+
+                <div class="planner-actions full-width">
+
+                    <button type="submit"
+                            id="saveAssignmentBtn"
+                            class="btn btn-primary"
+                            disabled>
+
+                        + Add Assignment
+
+                    </button>
+
+                    <button type="button"
+                            id="cancelAssignmentEdit"
+                            class="btn btn-outline"
+                            hidden>
+
+                        Cancel Edit
+
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <p id="assignmentMessage"
+               class="dashboard-message"
+               aria-live="polite">
+
+            </p>
+
+        </section>
+
+
+        <!-- 7. ASSIGNMENT LIST -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>My Assignments 📚</h2>
+
+                <p>
+                    Track your work and submission deadlines.
+                </p>
+
+            </div>
+
+
+            <!-- Search and Filter -->
+
+            <div class="assignment-filters">
+
+                <div class="form-group">
+
+                    <label for="assignmentSearch">
+
+                        Search Assignment
+
+                    </label>
+
+                    <input type="search"
+                           id="assignmentSearch"
+                           placeholder="Search by name or subject">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="assignmentFilter">
+
+                        Filter by Status
+
+                    </label>
+
+                    <select id="assignmentFilter">
+
+                        <option value="all">
+
+                            All Assignments
+
+                        </option>
+
+                        <option value="pending">
+
+                            Pending
+
+                        </option>
+
+                        <option value="in-progress">
+
+                            In Progress
+
+                        </option>
+
+                        <option value="completed">
+
+                            Completed
+
+                        </option>
+
+                        <option value="overdue">
+
+                            Overdue
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="assignmentSort">
+
+                        Sort By
+
+                    </label>
+
+                    <select id="assignmentSort">
+
+                        <option value="deadline">
+
+                            Nearest Deadline
+
+                        </option>
+
+                        <option value="priority">
+
+                            Highest Priority
+
+                        </option>
+
+                        <option value="newest">
+
+                            Recently Added
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Assignment Cards -->
+
+            <div id="assignmentList"
+                 class="assignment-grid">
+
+            </div>
+
+        </section>
+
+
+        <!-- 8. PAGE NAVIGATION -->
+
+        <section class="study-progress-link">
+
+            <h2>One assignment at a time! 🌱</h2>
+
+            <p>
+
+                Small efforts lead to great achievements.
+
+            </p>
+
+            <div class="timer-navigation">
+
+                <a href="study-planner.html"
+                   class="btn btn-primary">
+
+                    📚 Study Planner
+
+                </a>
+
+                <a href="study-progress.html"
+                   class="btn btn-outline">
+
+                    📈 Study Progress
+
+                </a>
+
+                <a href="student.html"
+                   class="btn btn-outline">
+
+                    Dashboard
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 9. FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Plan. Complete. Grow. Bloom.</p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="assignments.js"></script>
+
+</body>
+
+</html>

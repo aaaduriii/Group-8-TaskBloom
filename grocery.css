@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f2d5e0, #e7c4d4);
+    color: #542b43;
+    min-height: 100vh;
+}
+
+.grocery-header {
+    padding: 25px 5%;
+    text-align: center;
+}
+
+.back-btn {
+    display: inline-block;
+    float: left;
+    text-decoration: none;
+    color: white;
+    background: #873e60;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.header-content {
+    clear: both;
+    padding-top: 25px;
+}
+
+.header-content span {
+    font-size: 48px;
+}
+
+.header-content h1 {
+    font-size: 34px;
+    color: #853d60;
+    margin: 10px 0;
+}
+
+.header-content p {
+    color: #80536b;
+}
+
+.header-content h3 {
+    color: #a04470;
+    margin-top: 12px;
+}
+
+.grocery-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+.grocery-welcome {
+    text-align: center;
+    background: linear-gradient(120deg, #d98ba9, #a85d82);
+    color: white;
+    padding: 30px 20px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+}
+
+.grocery-welcome h2 {
+    margin-bottom: 10px;
+}
+
+.grocery-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card,
+.grocery-form-card,
+.inventory-section {
+    background: #fff8fa;
+    border: 1px solid #d9a5b9;
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 7px 20px rgba(105, 48, 75, 0.12);
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card span {
+    font-size: 30px;
+}
+
+.stat-card h3 {
+    margin: 10px 0;
+    color: #71344f;
+}
+
+.stat-card strong {
+    font-size: 27px;
+    color: #b34372;
+    overflow-wrap: anywhere;
+}
+
+.grocery-form-card,
+.inventory-section {
+    margin-bottom: 25px;
+}
+
+.grocery-form-card h2,
+.inventory-section h2 {
+    color: #783c59;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #71344f;
+}
+
+.form-group input,
+.form-group select,
+.list-heading select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9a5b9;
+    border-radius: 12px;
+    background: white;
+    color: #542b43;
+    font-size: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 18px;
+}
+
+.add-btn {
+    border: none;
+    background: #873e60;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #642b48;
+}
+
+.list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.list-heading h2 {
+    margin: 0;
+}
+
+.list-heading select {
+    width: auto;
+}
+
+.inventory-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #f8e5ed;
+    border: 1px solid #e5c0d0;
+    border-radius: 16px;
+    padding: 17px;
+    margin-bottom: 12px;
+}
+
+.inventory-info h3 {
+    color: #71344f;
+    margin-bottom: 7px;
+}
+
+.inventory-info p {
+    color: #936579;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.stock-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.status-available {
+    background: #d5ead8;
+    color: #356747;
+}
+
+.status-low-stock {
+    background: #f8e4b7;
+    color: #80551b;
+}
+
+.status-finished {
+    background: #f3cbd5;
+    color: #873e60;
+}
+
+.item-actions button {
+    border: none;
+    padding: 9px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #873e60;
+    color: white;
+}
+
+.empty-message {
+    text-align: center;
+    color: #936579;
+    padding: 25px;
+}
+
+@media (max-width: 650px) {
+    .grocery-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .list-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .list-heading select {
+        width: 100%;
+    }
+
+    .inventory-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

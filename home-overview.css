@@ -1,0 +1,273 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff5fa, #f2edff);
+    color: #75558d;
+    min-height: 100vh;
+}
+
+.overview-header {
+    padding: 25px 5%;
+    position: relative;
+    text-align: center;
+}
+
+.back-btn {
+    display: inline-block;
+    position: absolute;
+    left: 5%;
+    top: 25px;
+    text-decoration: none;
+    color: #805b96;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px #d9c9e5;
+}
+
+.header-content {
+    padding-top: 35px;
+}
+
+.main-icon {
+    font-size: 48px;
+}
+
+.header-content h1 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.header-content p {
+    color: #a080ae;
+    font-size: 16px;
+}
+
+.header-content h3 {
+    margin-top: 15px;
+    color: #b8759c;
+}
+
+.overview-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 25px 4%;
+}
+
+.welcome-card {
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 28px;
+    background: linear-gradient(120deg, #f9d9e9, #e8ddff);
+    margin-bottom: 35px;
+}
+
+.welcome-card h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    color: #887392;
+    margin-top: 8px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.summary-card,
+.quick-card,
+.empty-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #edddf2;
+    border-radius: 22px;
+    padding: 25px 18px;
+    text-align: center;
+    box-shadow: 0 7px 22px rgba(130, 91, 150, 0.09);
+}
+
+.summary-card span,
+.quick-card span,
+.empty-card span {
+    font-size: 36px;
+}
+
+.summary-card h3 {
+    margin: 15px 0 10px;
+    font-size: 17px;
+}
+
+.summary-card strong {
+    display: block;
+    font-size: 32px;
+    color: #b875a4;
+    margin: 10px 0;
+}
+
+.summary-card p,
+.quick-card p,
+.empty-card p {
+    color: #a18da9;
+    font-size: 14px;
+}
+
+.overview-section {
+    margin-bottom: 35px;
+}
+
+.overview-section h2 {
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.quick-card {
+    text-decoration: none;
+    color: #805b96;
+    transition: 0.25s;
+}
+
+.quick-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(130, 91, 150, 0.16);
+    background: #fffaff;
+}
+
+.quick-card h3 {
+    margin: 13px 0 9px;
+}
+
+.empty-card {
+    padding: 35px 20px;
+}
+
+.empty-card h3 {
+    margin: 12px 0;
+}
+
+@media (max-width: 900px) {
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .back-btn {
+        position: static;
+        margin-bottom: 15px;
+    }
+
+    .header-content {
+        padding-top: 15px;
+    }
+
+    .summary-grid,
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-card h2 {
+        font-size: 22px;
+    }
+}
+
+/* ===== DEEP PINTEREST PINK THEME ===== */
+
+body {
+    background: linear-gradient(135deg, #f5dce5, #ead0dc, #e4c9d9);
+    color: #542b43;
+}
+
+.overview-header h1 {
+    color: #853d60;
+}
+
+.header-content p {
+    color: #80536b;
+}
+
+.header-content h3 {
+    color: #a04470;
+}
+
+.back-btn {
+    background: #873e60;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(100, 35, 65, 0.2);
+}
+
+.back-btn:hover {
+    background: #642b48;
+}
+
+.welcome-card {
+    background: linear-gradient(120deg, #d98ba9, #bd7395, #a85d82);
+    box-shadow: 0 10px 25px rgba(110, 45, 75, 0.16);
+}
+
+.welcome-card h2 {
+    color: #ffffff;
+}
+
+.welcome-card p {
+    color: #fff0f5;
+}
+
+.summary-card,
+.quick-card,
+.empty-card {
+    background: #fff8fa;
+    border: 1px solid #d9a5b9;
+    box-shadow: 0 7px 20px rgba(105, 48, 75, 0.12);
+}
+
+.summary-card h3,
+.quick-card h3,
+.empty-card h3 {
+    color: #71344f;
+}
+
+.summary-card strong {
+    color: #b34372;
+}
+
+.summary-card p,
+.quick-card p,
+.empty-card p {
+    color: #936579;
+}
+
+.overview-section h2 {
+    color: #783c59;
+}
+
+.quick-card:hover {
+    background: #f8e5ed;
+    border-color: #bd7395;
+    box-shadow: 0 12px 25px rgba(105, 48, 75, 0.18);
+}
+
+#currentDate {
+    color: #fff5f8;
+    font-weight: bold;
+}

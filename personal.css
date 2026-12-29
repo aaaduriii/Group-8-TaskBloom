@@ -1,0 +1,1193 @@
+
+
+
+.personal-page {
+    background: #faf7fc;
+    color: #57416f;
+    font-family: Arial, sans-serif;
+}
+
+
+.personal-page .main-content {
+    background: #faf7fc;
+    padding: 35px;
+}
+
+.personal-page .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.personal-page .dashboard-header h1 {
+    color: #65438f;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.personal-page .dashboard-header p {
+    color: #796b86;
+}
+
+
+.personal-page .profile-box {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 14px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(100, 67, 143, 0.08);
+}
+
+
+.personal-page .welcome-card {
+    background: linear-gradient(120deg, #eee5ff, #fce7f3);
+    border-radius: 22px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.personal-page .welcome-card h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #65438f;
+}
+
+.personal-page .welcome-card p {
+    color: #796b86;
+    line-height: 1.6;
+}
+
+.personal-page .welcome-icon {
+    font-size: 55px;
+}
+
+
+.personal-page .feature-section h2,
+.personal-page .daily-focus h2 {
+    color: #65438f;
+    margin-bottom: 20px;
+}
+
+.personal-page .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.personal-page .feature-card {
+    display: block;
+    text-decoration: none;
+    background: white;
+    border: 1px solid #e8dff0;
+    border-radius: 18px;
+    padding: 25px;
+    color: #57416f;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 15px rgba(100, 67, 143, 0.06);
+}
+
+.personal-page .feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(100, 67, 143, 0.12);
+}
+
+.personal-page .feature-icon {
+    font-size: 32px;
+}
+
+.personal-page .feature-card h3 {
+    margin: 15px 0 10px;
+    color: #65438f;
+}
+
+.personal-page .feature-card p {
+    color: #796b86;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.personal-page .card-link {
+    color: #8665b5;
+    font-weight: bold;
+}
+
+
+.personal-page .daily-focus {
+    margin-top: 35px;
+}
+
+.personal-page .focus-card {
+    background: white;
+    border: 1px solid #e8dff0;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.personal-page .focus-card > span {
+    font-size: 35px;
+}
+
+.personal-page .focus-card h3 {
+    color: #65438f;
+    margin-bottom: 8px;
+}
+
+.personal-page .focus-card p {
+    color: #796b86;
+}
+
+/* Placeholder Sections */
+.personal-page .placeholder-section {
+    background: white;
+    border: 1px solid #e8dff0;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.personal-page .placeholder-section h2 {
+    color: #65438f;
+    margin-bottom: 12px;
+}
+
+.personal-page .placeholder-section p {
+    color: #796b86;
+}
+
+@media (max-width: 768px) {
+    .personal-page .main-content {
+        padding: 20px;
+    }
+
+    .personal-page .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .personal-page .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-page .welcome-card {
+        padding: 22px;
+    }
+
+    .personal-page .welcome-icon {
+        font-size: 35px;
+    }
+}
+
+.personal-page .routine-section {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    border: 2px solid #bfdbfe;
+    border-radius: 22px;
+    padding: 28px;
+    margin: 30px 0;
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.10);
+}
+
+.personal-page .routine-heading h2 {
+    color: #1e40af;
+    font-size: 24px;
+}
+
+.personal-page .routine-heading p {
+    color: #475569;
+}
+
+.personal-page .routine-date {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 10px;
+}
+
+.personal-page .routine-progress {
+    background: white;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 20px 0;
+}
+
+.personal-page .progress-info {
+    color: #1e40af;
+}
+
+.personal-page .progress-bar {
+    background: #dbeafe;
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.personal-page .progress-fill {
+    background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+    height: 100%;
+    border-radius: 10px;
+}
+
+.personal-page .routine-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.personal-page .routine-item {
+    background: white;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    color: #1e3a8a;
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.personal-page .routine-item:hover {
+    background: #eff6ff;
+    border-color: #3b82f6;
+}
+
+.personal-page .routine-item input {
+    accent-color: #2563eb;
+    width: 18px;
+    height: 18px;
+}
+
+.personal-page .routine-item input:checked + span {
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+@media (max-width: 768px) {
+    .personal-page .routine-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.personal-heading {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.heading-cat {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+/* =========================
+   Weather Section
+========================= */
+
+.personal-page .weather-section {
+    margin: 30px 0;
+}
+
+.personal-page .weather-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.personal-page .weather-heading h2 {
+    color: #527b70;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.personal-page .weather-heading p {
+    color: #788d83;
+}
+
+.personal-page .weather-heading > span {
+    font-size: 35px;
+}
+
+.personal-page .weather-card {
+    background: linear-gradient(120deg, #e1f2e9, #fff1df, #fce8e3);
+    border: 1px solid #d5e8dc;
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(82, 123, 112, 0.08);
+}
+
+.personal-page .weather-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.personal-page .weather-main h3 {
+    color: #527b70;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.personal-page .weather-main p {
+    color: #788d83;
+}
+
+.personal-page .weather-main > span {
+    font-size: 48px;
+}
+
+.personal-page .weather-temperature {
+    margin: 15px 0;
+}
+
+.personal-page .weather-temperature span {
+    font-size: 48px;
+    font-weight: bold;
+    color: #527b70;
+}
+
+.personal-page .weather-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.personal-page .weather-details > div {
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid #e1e9df;
+    border-radius: 15px;
+    padding: 16px;
+}
+
+.personal-page .weather-details span {
+    font-size: 22px;
+}
+
+.personal-page .weather-details p {
+    color: #788d83;
+    margin: 7px 0;
+}
+
+.personal-page .weather-details strong {
+    color: #527b70;
+    font-size: 18px;
+}
+
+.personal-page #weatherUpdated {
+    color: #788d83;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+    .personal-page .weather-card {
+        padding: 20px;
+    }
+
+    .personal-page .weather-temperature span {
+        font-size: 40px;
+    }
+}
+
+/* Compact Weather Card - Right Alignment */
+
+.personal-page .weather-section {
+    width: 340px;
+    max-width: 100%;
+    margin: 20px 0 25px auto;
+}
+
+.personal-page .weather-heading {
+    margin-bottom: 10px;
+}
+
+.personal-page .weather-heading h2 {
+    font-size: 19px;
+}
+
+.personal-page .weather-heading p {
+    font-size: 12px;
+}
+
+.personal-page .weather-heading > span {
+    font-size: 25px;
+}
+
+.personal-page .weather-card {
+    padding: 16px;
+    border-radius: 18px;
+}
+
+.personal-page .weather-main h3 {
+    font-size: 17px;
+}
+
+.personal-page .weather-main > span {
+    font-size: 35px;
+}
+
+.personal-page .weather-temperature {
+    margin: 8px 0;
+}
+
+.personal-page .weather-temperature span {
+    font-size: 36px;
+}
+
+.personal-page .weather-details {
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.personal-page .weather-details > div {
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.personal-page .weather-details span {
+    font-size: 17px;
+}
+
+.personal-page .weather-details p {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.personal-page .weather-details strong {
+    font-size: 15px;
+}
+
+.personal-page #weatherUpdated {
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .personal-page .weather-section {
+        width: 100%;
+    }
+}
+
+
+/* Extra Compact Weather Card */
+
+.personal-page .weather-section {
+    width: 260px;
+    max-width: 100%;
+    margin: 15px 0 20px auto;
+}
+
+.personal-page .weather-heading {
+    margin-bottom: 7px;
+}
+
+.personal-page .weather-heading h2 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.personal-page .weather-heading p {
+    font-size: 10px;
+}
+
+.personal-page .weather-heading > span {
+    font-size: 20px;
+}
+
+.personal-page .weather-card {
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.personal-page .weather-main h3 {
+    font-size: 15px;
+}
+
+.personal-page .weather-main p {
+    font-size: 11px;
+}
+
+.personal-page .weather-main > span {
+    font-size: 28px;
+}
+
+.personal-page .weather-temperature {
+    margin: 5px 0;
+}
+
+.personal-page .weather-temperature span {
+    font-size: 30px;
+}
+
+.personal-page .weather-details {
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.personal-page .weather-details > div {
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.personal-page .weather-details span {
+    font-size: 15px;
+}
+
+.personal-page .weather-details p {
+    font-size: 10px;
+    margin: 3px 0;
+}
+
+.personal-page .weather-details strong {
+    font-size: 13px;
+}
+
+.personal-page #weatherUpdated {
+    font-size: 9px;
+    margin-top: 7px;
+}
+
+/* Mini Weather Widget */
+
+.personal-page .weather-section {
+    width: 200px;
+    max-width: 100%;
+    margin: 12px 0 18px auto;
+}
+
+.personal-page .weather-heading {
+    margin-bottom: 5px;
+}
+
+.personal-page .weather-heading h2 {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.personal-page .weather-heading p {
+    font-size: 9px;
+}
+
+.personal-page .weather-heading > span {
+    font-size: 17px;
+}
+
+.personal-page .weather-card {
+    padding: 9px;
+    border-radius: 12px;
+}
+
+.personal-page .weather-main h3 {
+    font-size: 13px;
+}
+
+.personal-page .weather-main p {
+    font-size: 10px;
+}
+
+.personal-page .weather-main > span {
+    font-size: 23px;
+}
+
+.personal-page .weather-temperature {
+    margin: 3px 0;
+}
+
+.personal-page .weather-temperature span {
+    font-size: 25px;
+}
+
+.personal-page .weather-details {
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.personal-page .weather-details > div {
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.personal-page .weather-details span {
+    font-size: 13px;
+}
+
+.personal-page .weather-details p {
+    font-size: 9px;
+    margin: 3px 0;
+}
+
+.personal-page .weather-details strong {
+    font-size: 11px;
+}
+
+.personal-page #weatherUpdated {
+    font-size: 8px;
+    margin-top: 6px;
+}
+/* ===============================
+   Brainstorming Studio
+=============================== */
+
+.personal-page .brainstorm-section {
+    background: linear-gradient(135deg, #f3eaff, #fff0f6);
+    border: 1px solid #e5d5f5;
+    border-radius: 22px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 0 6px 20px rgba(100, 67, 143, 0.08);
+}
+
+.personal-page .brainstorm-header h2 {
+    color: #65438f;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.personal-page .brainstorm-header p {
+    color: #796b86;
+    margin-bottom: 25px;
+}
+
+.personal-page .brainstorm-card {
+    background: white;
+    border: 1px solid #eadff2;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.personal-page .brainstorm-card h3 {
+    color: #65438f;
+    margin-bottom: 22px;
+}
+
+.personal-page .brainstorm-card label {
+    display: block;
+    color: #57416f;
+    font-weight: 600;
+    margin: 16px 0 8px;
+}
+
+.personal-page .brainstorm-card input,
+.personal-page .brainstorm-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dfd2eb;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #57416f;
+    background: #fdfbff;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.personal-page .brainstorm-card input:focus,
+.personal-page .brainstorm-card textarea:focus {
+    border-color: #a77bd1;
+    box-shadow: 0 0 0 3px rgba(167, 123, 209, 0.12);
+}
+
+.personal-page .brainstorm-card textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.personal-page #saveBrainstorm {
+    background: linear-gradient(120deg, #9870c5, #d28db5);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.2s ease;
+}
+
+.personal-page #saveBrainstorm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(100, 67, 143, 0.18);
+}
+
+.personal-page #saveBrainstorm:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.personal-page #brainstormMessage {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #65438f;
+}
+
+@media (max-width: 768px) {
+    .personal-page .brainstorm-section {
+        padding: 18px;
+    }
+
+    .personal-page .brainstorm-card {
+        padding: 18px;
+    }
+}
+
+/* ==============================
+   Brainstorming Studio - Improved Design
+============================== */
+
+.brainstorm-section {
+    width: 100%;
+    padding: 35px 30px;
+    box-sizing: border-box;
+}
+
+.brainstorm-header {
+    margin-bottom: 30px;
+}
+
+.brainstorm-header h2 {
+    font-size: 32px;
+    color: #57416f;
+    margin-bottom: 12px;
+}
+
+.brainstorm-header p {
+    font-size: 17px;
+    color: #78688a;
+    line-height: 1.6;
+}
+
+.brainstorm-card {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 32px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #eadff3;
+    border-radius: 22px;
+    box-shadow: 0 6px 22px rgba(87, 65, 111, 0.07);
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.brainstorm-card h3 {
+    font-size: 23px;
+    color: #65438f;
+    margin: 0 0 12px;
+}
+
+.brainstorm-card label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #57416f;
+    margin: 8px 0 2px;
+}
+
+.brainstorm-card input[type="text"],
+.brainstorm-card textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #ded1eb;
+    border-radius: 12px;
+    background: #fdfbff;
+    color: #40334d;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.brainstorm-card input[type="text"] {
+    min-height: 48px;
+}
+
+.brainstorm-card textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.brainstorm-card input:focus,
+.brainstorm-card textarea:focus {
+    border-color: #a98acb;
+    box-shadow: 0 0 0 3px rgba(169, 138, 203, 0.15);
+}
+
+#saveBrainstorm {
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #8060a5, #b58acb);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#saveBrainstorm:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(101, 67, 143, 0.2);
+}
+
+#saveBrainstorm:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+}
+
+#brainstormMessage {
+    min-height: 22px;
+    margin: 5px 0 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #65438f;
+}
+
+@media (max-width: 600px) {
+    .brainstorm-section {
+        padding: 22px 12px;
+    }
+
+    .brainstorm-card {
+        padding: 20px;
+    }
+
+    .brainstorm-header h2 {
+        font-size: 25px;
+    }
+
+    .brainstorm-header p {
+        font-size: 15px;
+    }
+}
+/* Bloom Journal Feature Card */
+
+.journal-card {
+    background: linear-gradient(135deg, #f3e8ff, #fce7f3);
+    border: 1px solid #e8d5f5;
+    transition: all 0.3s ease;
+}
+
+.journal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(130, 85, 160, 0.15);
+}
+
+.journal-card h3 {
+    color: #65438f;
+}
+
+.journal-card p {
+    color: #705b7e;
+}
+
+.journal-card .card-link {
+    color: #8655ad;
+    font-weight: 600;
+}
+
+/* ==============================
+   MY WELLBEING - EXERCISE TRACKER
+============================== */
+
+.wellbeing-section {
+    margin-top: 35px;
+    padding: 25px;
+    background: #fff8fc;
+    border: 1px solid #f0ddec;
+    border-radius: 22px;
+}
+
+.wellbeing-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.wellbeing-heading h2 {
+    color: #805b83;
+    margin-bottom: 6px;
+}
+
+.wellbeing-heading p {
+    color: #a18ba3;
+    font-size: 13px;
+}
+
+.wellbeing-heading > span {
+    font-size: 30px;
+}
+
+.exercise-goal-card,
+.exercise-tracker-card,
+.exercise-timer-card {
+    background: #ffffff;
+    padding: 22px;
+    margin-bottom: 18px;
+    border: 1px solid #f0e1ef;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(150, 105, 150, 0.06);
+}
+
+.exercise-goal-card h3,
+.exercise-tracker-card h3,
+.exercise-timer-card h3 {
+    color: #805b83;
+    margin-bottom: 8px;
+}
+
+.exercise-goal-card > p,
+.exercise-timer-card > p {
+    color: #a18ba3;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.exercise-goal-inputs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.exercise-goal-inputs label {
+    display: block;
+    color: #806a83;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.exercise-goal-inputs input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ead9e9;
+    border-radius: 10px;
+    background: #fffaff;
+    color: #705675;
+    outline: none;
+}
+
+#startExerciseGoal {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #d9b5d9;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#exerciseGoalMessage {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #8b688d;
+}
+
+.exercise-countdown {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.exercise-countdown > div {
+    text-align: center;
+    padding: 18px 10px;
+    background: #fff4fa;
+    border-radius: 14px;
+}
+
+.exercise-countdown strong {
+    display: block;
+    font-size: 30px;
+    color: #bd83ad;
+    margin-bottom: 5px;
+}
+
+.exercise-countdown span {
+    color: #987f96;
+    font-size: 12px;
+}
+
+.exercise-progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #f2e8f1;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0 10px;
+}
+
+#exerciseProgressFill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #d7a9d1, #a9b8e8);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#exerciseProgressText {
+    color: #987f96;
+    font-size: 12px;
+}
+
+.exercise-timer-card {
+    text-align: center;
+}
+
+#exerciseTimer {
+    font-size: 52px;
+    font-weight: 700;
+    color: #a879a5;
+    margin: 22px 0 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+#exerciseTimerMessage {
+    color: #987f96;
+    font-size: 13px;
+}
+
+.exercise-timer-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.exercise-timer-buttons button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 11px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#startExerciseTimer {
+    background: #b8d9c4;
+    color: #416b52;
+}
+
+#pauseExerciseTimer {
+    background: #f8e5b9;
+    color: #896c36;
+}
+
+#resetExerciseTimer {
+    background: #f4d8e5;
+    color: #985b78;
+}
+
+@media (max-width: 600px) {
+    .exercise-goal-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    #exerciseTimer {
+        font-size: 42px;
+    }
+
+    .wellbeing-section {
+        padding: 15px;
+    }
+}
+/* =====================================
+   PERSONAL DASHBOARD TOP WIDGETS
+===================================== */
+
+.personal-page .personal-top-widgets {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 260px !important;
+    gap: 24px;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Routine - Left Column */
+
+.personal-page .personal-top-widgets > .routine-section {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100% !important;
+    min-width: 0;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+/* Weather - Right Column */
+
+.personal-page .personal-top-widgets > .weather-section {
+    grid-column: 2;
+    grid-row: 1;
+    width: 260px !important;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+/* Prevent Internal Overflow */
+
+.personal-page .routine-section *,
+.personal-page .weather-section * {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.personal-page .routine-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.personal-page .weather-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Responsive Layout */
+
+@media (max-width: 900px) {
+    .personal-page .personal-top-widgets {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .personal-page .personal-top-widgets > .routine-section,
+    .personal-page .personal-top-widgets > .weather-section {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .personal-page .routine-list {
+        grid-template-columns: 1fr;
+    }
+}
