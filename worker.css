@@ -1,0 +1,352 @@
+
+/* =========================================
+   TASKBLOOM WORKER DASHBOARD
+   Soft Blue + Lavender Theme
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7ff;
+    color: #334155;
+    min-height: 100vh;
+}
+
+/* MAIN DASHBOARD */
+
+.worker-dashboard {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+
+.topbar {
+    width: 100%;
+    min-height: 90px;
+    padding: 18px 7%;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #e5edff;
+    box-shadow: 0 3px 15px rgba(91, 141, 239, 0.06);
+}
+
+.brand h2 {
+    color: #507bd5;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.brand p {
+    color: #91a2c0;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* PROFILE */
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #f5f7ff;
+    padding: 10px 15px;
+    border-radius: 13px;
+    color: #526789;
+    font-size: 14px;
+}
+
+/* LOGOUT */
+
+.logout-btn {
+    background: linear-gradient(135deg, #ffe4ec, #f9d5e5);
+    color: #c33e70;
+    border: 1px solid #f5bfd3;
+    padding: 11px 19px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.25s;
+    white-space: nowrap;
+}
+
+.logout-btn:hover {
+    background: #fbcfe0;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(217, 70, 114, 0.15);
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 30px;
+    flex: 1;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.welcome-tag {
+    display: inline-block;
+    background: #e5edff;
+    color: #6485c5;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.welcome-section h1 {
+    color: #334e7e;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    color: #8494b0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FEATURE CONTAINER */
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* FEATURE CARD */
+
+.feature-card {
+    padding: 35px 30px;
+    border-radius: 22px;
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid transparent;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(80, 110, 170, 0.12);
+}
+
+/* TEAMCONNECT CARD */
+
+.teamconnect-card {
+    background: linear-gradient(145deg, #e7efff, #f5f7ff);
+    border-color: #d7e4ff;
+}
+
+/* MY FOCUS CARD */
+
+.myfocus-card {
+    background: linear-gradient(145deg, #e6f7f1, #f4fbf8);
+    border-color: #d2eee3;
+}
+
+/* FEATURE ICON */
+
+.feature-icon {
+    width: 65px;
+    height: 65px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 31px;
+    margin-bottom: 22px;
+}
+
+/* FEATURE TAG */
+
+.feature-tag {
+    color: #718bbd;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.myfocus-card .feature-tag {
+    color: #659b85;
+}
+
+/* FEATURE TITLE */
+
+.feature-card h2 {
+    color: #3e5e98;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.myfocus-card h2 {
+    color: #477f69;
+}
+
+/* FEATURE DESCRIPTION */
+
+.feature-card > p {
+    color: #71809a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* FEATURE BUTTON */
+
+.feature-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #5b8def;
+    color: white;
+    padding: 13px 21px;
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+    margin-top: auto;
+}
+
+.feature-button:hover {
+    background: #4778db;
+    transform: translateY(-2px);
+}
+
+.myfocus-card .feature-button {
+    background: #82bda5;
+}
+
+.myfocus-card .feature-button:hover {
+    background: #659f86;
+}
+
+/* COMING SOON */
+
+.coming-button {
+    background: #a9c9bb !important;
+    color: #ffffff;
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+.coming-button:hover {
+    transform: none;
+}
+
+/* FEATURE HIGHLIGHTS */
+
+.feature-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.feature-highlights span {
+    background: rgba(255, 255, 255, 0.75);
+    color: #637da9;
+    padding: 8px 11px;
+    border-radius: 9px;
+    font-size: 11px;
+}
+
+.myfocus-card .feature-highlights span {
+    color: #628b79;
+}
+
+/* FOOTER */
+
+.worker-footer {
+    width: 100%;
+    text-align: center;
+    padding: 22px 15px;
+    color: #91a2bd;
+    font-size: 12px;
+    background: #ffffff;
+    border-top: 1px solid #e5edff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .topbar {
+        padding: 18px 5%;
+    }
+
+    .main-content {
+        padding: 40px 22px;
+    }
+
+    .welcome-section h1 {
+        font-size: 27px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .feature-card {
+        min-height: 350px;
+        padding: 28px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .profile {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .welcome-section p {
+        font-size: 13px;
+    }
+
+    .feature-card h2 {
+        font-size: 22px;
+    }
+
+    .feature-highlights {
+        gap: 7px;
+    }
+}
