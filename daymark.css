@@ -1,0 +1,306 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #faf5ff, #fff5f8, #f1f5ff);
+    color: #514765;
+    min-height: 100vh;
+}
+
+.daymark-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 25px 60px;
+}
+
+.daymark-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #8c75b5;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #81709f;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.back-link:hover {
+    color: #b17eae;
+}
+
+.daymark-welcome {
+    background: linear-gradient(120deg, #e9ddff, #ffe4f0);
+    border-radius: 25px;
+    padding: 35px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(137, 109, 173, 0.08);
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    color: #9979b4;
+    margin-bottom: 8px;
+}
+
+.daymark-welcome h1 {
+    font-size: 36px;
+    color: #665184;
+    margin-bottom: 8px;
+}
+
+.daymark-welcome p {
+    color: #796987;
+}
+
+.welcome-icon {
+    font-size: 65px;
+}
+
+.daymark-message {
+    background: #e8f8ed;
+    color: #397b54;
+    padding: 15px 20px;
+    border-radius: 13px;
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.daymark-form-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #eee5f7;
+    border-radius: 22px;
+    padding: 28px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 25px rgba(100, 80, 130, 0.06);
+}
+
+.daymark-form-card h2,
+.daymark-events h2 {
+    color: #705b91;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.daymark-form-card > p {
+    color: #9a8ca7;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.daymark-form-card form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+.daymark-form-card label {
+    font-size: 13px;
+    font-weight: 800;
+    color: #746487;
+    align-self: end;
+}
+
+.daymark-form-card input:not([type="checkbox"]),
+.daymark-form-card select,
+.daymark-form-card textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e8deef;
+    border-radius: 11px;
+    background: #fcfaff;
+    color: #574a68;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.daymark-form-card input:focus,
+.daymark-form-card select:focus,
+.daymark-form-card textarea:focus {
+    border-color: #b69bd8;
+    box-shadow: 0 0 0 3px rgba(182, 155, 216, 0.13);
+}
+
+.daymark-form-card textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.repeat-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    align-self: center !important;
+    padding: 10px 0;
+}
+
+.repeat-option input {
+    accent-color: #a887d0;
+    width: 17px;
+    height: 17px;
+}
+
+.daymark-form-card button {
+    grid-column: 1 / -1;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    background: linear-gradient(100deg, #a88bd0, #d69cbd);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.daymark-form-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 17px rgba(169, 133, 197, 0.25);
+}
+
+.daymark-events h2 {
+    margin-bottom: 20px;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.event-card {
+    background: white;
+    border: 1px solid #eee5f7;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 7px 20px rgba(100, 80, 130, 0.06);
+}
+
+.event-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.event-card-top > span:first-child {
+    font-size: 30px;
+}
+
+.event-type {
+    background: #f5edff;
+    color: #9274b1;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.event-card h3 {
+    color: #66527f;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.event-date {
+    color: #a194ac;
+    font-size: 12px;
+}
+
+.countdown {
+    background: #fff0f6;
+    color: #a66d91;
+    padding: 13px;
+    border-radius: 12px;
+    margin: 17px 0 12px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.countdown strong {
+    font-size: 25px;
+    margin-right: 4px;
+}
+
+.event-notes {
+    font-size: 12px;
+    color: #83758f;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.reminder-info {
+    font-size: 11px;
+    color: #a195ad;
+}
+
+.empty-state {
+    text-align: center;
+    background: white;
+    border: 1px dashed #d9c9eb;
+    border-radius: 20px;
+    padding: 45px 20px;
+}
+
+.empty-state span {
+    font-size: 42px;
+}
+
+.empty-state h3 {
+    color: #76628e;
+    margin: 12px 0 5px;
+}
+
+.empty-state p {
+    color: #a095ad;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .daymark-container {
+        padding: 20px 15px 40px;
+    }
+
+    .daymark-welcome {
+        padding: 25px 20px;
+    }
+
+    .daymark-welcome h1 {
+        font-size: 28px;
+    }
+
+    .welcome-icon {
+        font-size: 42px;
+    }
+
+    .daymark-form-card form,
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+}

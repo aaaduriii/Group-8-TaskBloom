@@ -1,0 +1,54 @@
+
+/* Prayer Time Page */
+
+.prayer-card {
+    margin-top: 25px;
+}
+
+.prayer-status {
+    text-align: center;
+    color: #765b91;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.prayer-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.prayer-item {
+    background: #f8f2ff;
+    border-radius: 16px;
+    padding: 25px 10px;
+    text-align: center;
+    border: 1px solid #eee3fa;
+}
+
+.prayer-item:nth-child(even) {
+    background: #fff0f6;
+}
+
+.prayer-item div {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.prayer-item h3 {
+    color: #57416f;
+    margin-bottom: 10px;
+}
+
+.prayer-item p {
+    color: #76519b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .prayer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

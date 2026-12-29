@@ -1,0 +1,230 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #f3efff, #edf5ff, #fff1f7);
+    color: #505477;
+    min-height: 100vh;
+}
+
+.requests-container {
+    max-width: 1050px;
+    margin: 38px auto;
+    padding: 22px;
+}
+
+.requests-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.requests-header h1 {
+    color: #57538c;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.requests-header p {
+    color: #9290b0;
+    margin-top: 6px;
+    font-weight: 700;
+}
+
+.requests-header a {
+    text-decoration: none;
+    background: white;
+    color: #686398;
+    padding: 11px 17px;
+    border-radius: 12px;
+    font-weight: 800;
+    box-shadow: 0 4px 12px rgba(93, 87, 145, 0.08);
+    transition: 0.25s;
+}
+
+.requests-header a:hover {
+    background: #e9e5ff;
+    transform: translateY(-2px);
+}
+
+.requests-welcome {
+    padding: 32px;
+    margin-bottom: 27px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #c9c8f5, #b9d9f4, #e9ccec);
+    box-shadow: 0 8px 22px rgba(115, 110, 170, 0.12);
+}
+
+.requests-welcome h2 {
+    color: #484b79;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 9px;
+}
+
+.requests-welcome p {
+    color: #65698e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.request-message {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    background: #e5f5ed;
+    color: #427c61;
+    border-radius: 13px;
+    font-weight: 800;
+}
+
+.request-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.request-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 23px;
+    background: rgba(255,255,255,0.94);
+    border: 1px solid #e8e4f5;
+    border-radius: 19px;
+    box-shadow: 0 7px 22px rgba(86, 80, 135, 0.07);
+    transition: 0.25s;
+}
+
+.request-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(86, 80, 135, 0.12);
+}
+
+.request-avatar {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #e6e1ff, #d9edff);
+    font-size: 26px;
+}
+
+.request-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.request-details h3 {
+    color: #57538c;
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 6px;
+}
+
+.request-details p {
+    color: #8584a2;
+    font-size: 13px;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.request-details small {
+    display: block;
+    margin-top: 9px;
+    color: #a19fb8;
+    font-size: 11px;
+}
+
+.request-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.request-actions button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.approve-button {
+    background: linear-gradient(120deg, #b9e7d2, #a9d9ce);
+    color: #376b60;
+}
+
+.reject-button {
+    background: linear-gradient(120deg, #f4d4df, #edc8d5);
+    color: #985b78;
+}
+
+.request-actions button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(90, 85, 140, 0.12);
+}
+
+.request-empty {
+    padding: 65px 20px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e8e4f5;
+    border-radius: 20px;
+    box-shadow: 0 7px 22px rgba(86, 80, 135, 0.06);
+}
+
+.request-empty h3 {
+    color: #7771ae;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.request-empty p {
+    color: #9996b0;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .requests-container {
+        margin: 15px auto;
+        padding: 14px;
+    }
+
+    .requests-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .requests-header h1 {
+        font-size: 23px;
+    }
+
+    .request-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 18px;
+    }
+
+    .request-actions {
+        width: 100%;
+    }
+
+    .request-actions button {
+        flex: 1;
+    }
+}

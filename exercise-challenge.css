@@ -1,0 +1,511 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f6, #f0edff, #eaf7ff);
+    color: #51465f;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.exercise-page {
+    max-width: 850px;
+    margin: auto;
+}
+
+.back-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #8b65b5;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.exercise-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.exercise-header h1 {
+    color: #9369b5;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.exercise-header p {
+    color: #897d96;
+    font-size: 15px;
+}
+
+.exercise-goal-card,
+.exercise-progress-card,
+.exercise-timer-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #f0e3f8;
+    border-radius: 22px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 7px 22px rgba(142, 112, 170, 0.10);
+}
+
+.exercise-goal-card h2,
+.exercise-progress-card h2,
+.exercise-timer-card h2 {
+    color: #9068b3;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.goal-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.goal-inputs label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.goal-inputs input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e6d8f1;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    background: #fffaff;
+    color: #51465f;
+}
+
+.goal-inputs input:focus {
+    border-color: #b994d5;
+    box-shadow: 0 0 0 3px #f3e9fa;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    background: #b994d5;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #9870ba;
+    transform: translateY(-2px);
+}
+
+#exerciseGoalMessage {
+    margin-top: 13px;
+    font-size: 14px;
+    color: #8b65b5;
+}
+
+.progress-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 17px;
+    font-size: 14px;
+}
+
+.progress-details span {
+    font-weight: bold;
+    color: #9369b5;
+}
+
+.progress-bar {
+    height: 15px;
+    width: 100%;
+    background: #f1e9f7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#exerciseProgressFill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #c6a2e5, #f3a9c8);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#exerciseProgressText {
+    text-align: center;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #9870ba;
+    font-size: 14px;
+}
+
+.exercise-timer-card {
+    text-align: center;
+}
+
+#exerciseTimer {
+    font-size: 55px;
+    font-weight: bold;
+    color: #a77bc8;
+    margin: 20px 0;
+    letter-spacing: 3px;
+}
+
+#exerciseTimerMessage {
+    color: #897d96;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#startExerciseTimer {
+    background: #91c9ad;
+}
+
+#startExerciseTimer:hover {
+    background: #72ad90;
+}
+
+#pauseExerciseTimer {
+    background: #e9b5ca;
+}
+
+#pauseExerciseTimer:hover {
+    background: #d995b2;
+}
+
+#resetExerciseTimer {
+    background: #a9a1d6;
+}
+
+#resetExerciseTimer:hover {
+    background: #8d83c0;
+}
+
+@media (max-width: 600px) {
+    .exercise-header h1 {
+        font-size: 25px;
+    }
+
+    .goal-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    .exercise-goal-card,
+    .exercise-progress-card,
+    .exercise-timer-card {
+        padding: 19px;
+    }
+
+    #exerciseTimer {
+        font-size: 43px;
+    }
+}
+
+/* Darker Cute Colour Theme */
+
+body {
+    background: linear-gradient(135deg, #f5e1f0, #e5d9f5, #dceafa);
+    color: #51405f;
+}
+
+.exercise-goal-card,
+.exercise-progress-card,
+.exercise-timer-card {
+    background: #fffafd;
+    border: 1px solid #e5c9e8;
+    box-shadow: 0 8px 25px rgba(120, 76, 137, 0.13);
+}
+
+.exercise-header h1,
+.exercise-goal-card h2,
+.exercise-progress-card h2,
+.exercise-timer-card h2 {
+    color: #89549e;
+}
+
+/* Circular Timer */
+
+#exerciseTimer {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 53px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    color: #804b9b;
+
+    background: linear-gradient(
+        145deg,
+        #f8d9e9,
+        #e8d5f5,
+        #d9d8f6
+    );
+
+    border: 8px solid #c69bd2;
+
+    box-shadow:
+        0 0 0 8px #f5e9f7,
+        0 10px 25px rgba(125, 77, 145, 0.20),
+        inset 0 3px 12px rgba(255, 255, 255, 0.8);
+}
+
+/* Darker Buttons */
+
+button {
+    background: #9865ae;
+}
+
+button:hover {
+    background: #7d4d96;
+}
+
+#startExerciseTimer {
+    background: #6eaa8c;
+}
+
+#startExerciseTimer:hover {
+    background: #528d70;
+}
+
+#pauseExerciseTimer {
+    background: #d77fa5;
+}
+
+#pauseExerciseTimer:hover {
+    background: #bf628b;
+}
+
+#resetExerciseTimer {
+    background: #897bc2;
+}
+
+#resetExerciseTimer:hover {
+    background: #7162a9;
+}
+
+#exerciseProgressFill {
+    background: linear-gradient(90deg, #a56cbd, #dc85ae);
+}
+
+@media (max-width: 600px) {
+    #exerciseTimer {
+        width: 190px;
+        height: 190px;
+        font-size: 43px;
+    }
+}
+
+#exerciseDayLabel {
+    display: inline-block;
+    background: #ead5f1;
+    color: #804b9b;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 15px auto 5px;
+    border: 2px solid #d5afdF;
+}
+
+#exerciseTimerMessage {
+    color: #925b9e;
+    font-weight: 600;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.exercise-music-card {
+    background: #fffafd;
+    border: 1px solid #dfc1e9;
+    border-radius: 22px;
+    padding: 25px;
+    margin-bottom: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(120, 76, 137, 0.13);
+}
+
+.exercise-music-card h2 {
+    color: #89549e;
+    margin-bottom: 8px;
+}
+
+.exercise-music-card p {
+    color: #89718f;
+    margin-bottom: 18px;
+}
+
+.youtube-player {
+    width: 100%;
+    max-width: 550px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 4px solid #e5c9e8;
+}
+
+.youtube-player iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.exercise-music-card {
+    background: #fffafd;
+    border: 1px solid #dfc1e9;
+    border-radius: 22px;
+    padding: 25px;
+    margin-top: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(120, 76, 137, 0.13);
+}
+
+.exercise-music-card h2 {
+    color: #89549e;
+    margin-bottom: 8px;
+}
+
+.exercise-music-card p {
+    color: #89718f;
+    margin-bottom: 18px;
+}
+
+.youtube-player {
+    width: 100%;
+    max-width: 550px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 4px solid #e5c9e8;
+}
+
+.youtube-player iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+#exerciseDateRange {
+    display: table;
+    margin: 12px auto;
+    padding: 9px 18px;
+    background: #f8eafa;
+    color: #89549e;
+    border: 1px solid #dfc1e9;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* EXERCISE CALENDAR */
+
+.exercise-calendar-card {
+    background: #fffafd;
+    border: 1px solid #e5c9e8;
+    border-radius: 22px;
+    padding: 25px;
+    margin: 22px 0;
+    box-shadow: 0 8px 25px rgba(120, 76, 137, 0.12);
+}
+
+.exercise-calendar-card h2 {
+    color: #89549e;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.exercise-calendar-card > p {
+    color: #987fa0;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.calendar-month-title {
+    color: #89549e;
+    text-align: center;
+    margin: 20px 0 12px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 7px;
+    margin-bottom: 20px;
+}
+
+.calendar-day-name {
+    text-align: center;
+    color: #987fa0;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 0;
+}
+
+.calendar-date {
+    min-height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    background: #f5edf8;
+    color: #795b88;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.calendar-date.completed {
+    background: #f8cfe3;
+    color: #8d426b;
+    border: 1px solid #eaa9ca;
+}
+
+.calendar-date.missed {
+    background: #eee7f1;
+    color: #a18ca8;
+    border: 1px solid #d9cddd;
+}
+
+.calendar-date.today {
+    background: #dcd1f5;
+    color: #674c9c;
+    border: 2px solid #a995d5;
+}
+
+.calendar-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #896e94;
+    font-size: 12px;
+    font-weight: 600;
+}

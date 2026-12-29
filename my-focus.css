@@ -1,0 +1,298 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #f7f6fc;
+    color: #38334d;
+}
+
+.focus-dashboard {
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.focus-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 7%;
+    background: #ffffff;
+    border-bottom: 1px solid #eeebf5;
+}
+
+.focus-header h2 {
+    font-size: 25px;
+    color: #7865a9;
+    font-weight: 900;
+}
+
+.focus-header p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9a91af;
+    font-weight: 800;
+    margin-top: 3px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #7865a9;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 10px 18px;
+    background: #f2effb;
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+.back-link:hover {
+    background: #e7e0f7;
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+
+.focus-main {
+    max-width: 1200px;
+    width: 88%;
+    margin: 0 auto;
+}
+
+/* WELCOME */
+
+.focus-welcome {
+    margin: 45px 0 40px;
+    padding: 42px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #eae5f8, #f5eefa, #e8effb);
+    position: relative;
+    overflow: hidden;
+}
+
+.focus-welcome::after {
+    content: "✿";
+    position: absolute;
+    right: 55px;
+    top: 5px;
+    font-size: 150px;
+    color: rgba(130, 108, 175, 0.10);
+    transform: rotate(-15deg);
+}
+
+.focus-welcome > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    color: #8a75b6;
+}
+
+.focus-welcome h1 {
+    font-size: clamp(27px, 4vw, 39px);
+    margin: 12px 0;
+    color: #49405f;
+    position: relative;
+    z-index: 1;
+}
+
+.focus-welcome p {
+    color: #777087;
+    font-size: 15px;
+    max-width: 590px;
+    line-height: 1.8;
+    position: relative;
+    z-index: 1;
+}
+
+/* SECTION HEADING */
+
+.focus-section-heading {
+    margin-bottom: 23px;
+}
+
+.focus-section-heading > span {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #9b8ab9;
+}
+
+.focus-section-heading h2 {
+    font-size: 24px;
+    margin-top: 7px;
+    color: #49405f;
+}
+
+/* FEATURE GRID */
+
+.focus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.focus-card {
+    text-decoration: none;
+    color: inherit;
+    background: #ffffff;
+    border: 1px solid #eeeaf5;
+    border-radius: 20px;
+    padding: 25px;
+    min-height: 245px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.25s, box-shadow 0.25s;
+    position: relative;
+    overflow: hidden;
+}
+
+.focus-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 13px 30px rgba(75, 60, 110, 0.10);
+}
+
+.focus-icon {
+    width: 53px;
+    height: 53px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    margin-bottom: 19px;
+}
+
+.focus-tag {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    font-weight: 900;
+    color: #9888b4;
+}
+
+.focus-card h3 {
+    font-size: 23px;
+    margin: 7px 0;
+    color: #4b435e;
+}
+
+.focus-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #827c91;
+    margin-bottom: 20px;
+}
+
+.focus-arrow {
+    font-size: 12px;
+    font-weight: 900;
+    color: #806cae;
+    margin-top: auto;
+}
+
+/* INDIVIDUAL CARD COLORS */
+
+.daybloom .focus-icon {
+    background: #f1eafa;
+}
+
+.daymark .focus-icon {
+    background: #fcecf0;
+}
+
+.skybloom .focus-icon {
+    background: #eaf3fc;
+}
+
+.salahsync .focus-icon {
+    background: #eaf4ed;
+}
+
+.wellnest .focus-icon {
+    background: #fceef2;
+}
+
+.worknest .focus-icon {
+    background: #edf0fc;
+}
+
+/* QUOTE */
+
+.focus-quote {
+    margin: 38px 0;
+    padding: 25px;
+    border-radius: 18px;
+    background: #eeeafa;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.focus-quote span {
+    font-size: 30px;
+}
+
+.focus-quote p {
+    font-size: 14px;
+    color: #706486;
+    line-height: 1.7;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.focus-footer {
+    text-align: center;
+    padding: 23px;
+    color: #a39bb2;
+    font-size: 12px;
+    background: #ffffff;
+    border-top: 1px solid #eeebf5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .focus-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .focus-header {
+        padding: 18px 6%;
+    }
+
+    .focus-main {
+        width: 90%;
+    }
+
+    .focus-welcome {
+        padding: 28px 23px;
+        margin-top: 25px;
+    }
+
+    .focus-welcome::after {
+        right: 5px;
+        font-size: 100px;
+    }
+
+    .focus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .focus-card {
+        min-height: 220px;
+    }
+
+    .focus-section-heading h2 {
+        font-size: 21px;
+    }
+}

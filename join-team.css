@@ -1,0 +1,178 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eeeaff, #e6f3ff, #fff0f7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: #505477;
+}
+
+.join-container {
+    width: 100%;
+    max-width: 540px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #66649b;
+    font-size: 14px;
+    font-weight: 800;
+    transition: 0.25s;
+}
+
+.back-link:hover {
+    color: #454b83;
+    transform: translateX(-4px);
+}
+
+.join-card {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #e4e2f5;
+    border-radius: 25px;
+    padding: 42px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(82, 83, 145, 0.12);
+}
+
+.join-icon {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dcd9ff, #d5ebff);
+    border-radius: 25px;
+    font-size: 38px;
+    box-shadow: 0 7px 16px rgba(111, 112, 177, 0.12);
+}
+
+.join-card h1 {
+    color: #55538b;
+    font-size: 29px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.join-description {
+    color: #8989a9;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.join-card form {
+    text-align: left;
+}
+
+.join-card label {
+    display: block;
+    color: #62618f;
+    font-size: 14px;
+    font-weight: 900;
+    margin-bottom: 9px;
+}
+
+.join-card input {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #e3e2f5;
+    border-radius: 13px;
+    outline: none;
+    background: #fafaff;
+    color: #454c7a;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.join-card input:focus {
+    border-color: #9995dc;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(153, 149, 220, 0.13);
+}
+
+.join-card input::placeholder {
+    color: #b5b4cb;
+    font-size: 12px;
+    letter-spacing: 0;
+    font-weight: 600;
+}
+
+.join-card button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(120deg, #7775b9, #638fbd);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.join-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(100, 113, 180, 0.23);
+}
+
+.join-message {
+    padding: 13px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.join-message.success {
+    background: #e1f5eb;
+    color: #34785c;
+    border: 1px solid #c5ead7;
+}
+
+.join-message.error {
+    background: #fff0f2;
+    color: #a45570;
+    border: 1px solid #f4d5df;
+}
+
+.join-note {
+    margin-top: 24px;
+    padding: 14px;
+    background: #f0efff;
+    color: #7773a6;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.6;
+}
+
+@media (max-width: 500px) {
+    .join-card {
+        padding: 28px 20px;
+    }
+
+    .join-card h1 {
+        font-size: 25px;
+    }
+}

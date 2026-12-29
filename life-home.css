@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff5fa, #f1efff);
+    color: #51445f;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.life-header {
+    padding: 25px 6%;
+}
+
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #80649b;
+    background: white;
+    padding: 9px 17px;
+    border-radius: 20px;
+    font-size: 13px;
+    box-shadow: 0 3px 12px rgba(100, 70, 130, 0.08);
+}
+
+.header-content {
+    text-align: center;
+    padding: 25px 10px 15px;
+}
+
+.header-content span {
+    font-size: 42px;
+}
+
+.header-content h1 {
+    font-size: 32px;
+    color: #795b96;
+    margin: 8px 0;
+}
+
+.header-content p {
+    color: #9a89a8;
+    font-size: 14px;
+}
+
+.header-content h3 {
+    margin-top: 12px;
+    color: #b47d9e;
+    font-size: 15px;
+}
+
+/* MAIN */
+
+.life-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 10px 25px 40px;
+}
+
+.welcome-card {
+    background: linear-gradient(120deg, #fbddea, #e9e2ff);
+    padding: 22px 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(130, 100, 150, 0.08);
+}
+
+.welcome-card h2 {
+    color: #785d91;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.welcome-card p {
+    color: #88758f;
+    font-size: 13px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 22px 15px;
+    border-radius: 19px;
+    border: 1px solid #f0e6f4;
+    box-shadow: 0 5px 16px rgba(100, 70, 130, 0.06);
+    transition: 0.25s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(130, 100, 150, 0.13);
+}
+
+.feature-card span {
+    font-size: 34px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    color: #795f91;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.feature-card p {
+    color: #a093aa;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}

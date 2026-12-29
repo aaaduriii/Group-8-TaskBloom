@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.journal-page {
+    font-family: 'Lato', sans-serif;
+    background: #faf7fc;
+    color: #57416f;
+    min-height: 100vh;
+}
+
+.journal-header {
+    text-align: center;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #eee5ff, #fce7f3);
+}
+
+.back-link {
+    display: inline-block;
+    color: #65438f;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.journal-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.journal-header p {
+    color: #806b91;
+}
+
+.journal-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.journal-form,
+.journal-entries {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(87, 65, 111, 0.08);
+}
+
+.journal-form h2,
+.journal-entries h2 {
+    margin-bottom: 22px;
+}
+
+.journal-form label {
+    display: block;
+    margin: 16px 0 8px;
+    font-weight: bold;
+}
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e2d6ef;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fdfbff;
+}
+
+.journal-form textarea {
+    resize: vertical;
+}
+
+.journal-form button {
+    margin-top: 20px;
+    padding: 13px 24px;
+    background: #8060a8;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.journal-form button:hover {
+    background: #65438f;
+}
+
+/* Journal Entry Cards */
+
+.journal-entry-card {
+    background: #faf7fc;
+    border: 1px solid #eee5f5;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 18px;
+}
+
+.journal-entry-card h3 {
+    color: #65438f;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.journal-entry-card p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.journal-entry-card small {
+    color: #967fa8;
+    display: block;
+    margin-top: 12px;
+}
+
+/* Journal Form and Bloom Insights Side by Side */
+
+.journal-top-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.journal-top-layout > section {
+    min-width: 0;
+}
+
+/* Bloom Insights Section */
+
+.journal-recommendations {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(87, 65, 111, 0.08);
+}
+
+.journal-recommendations h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.recommendation-intro {
+    color: #967fa8;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+/* Small Recommendation Cards */
+
+.recommendation-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.recommendation-card {
+    padding: 14px;
+    border-radius: 13px;
+    border: 1px solid transparent;
+}
+
+.recommendation-card h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.recommendation-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.positive-card {
+    background: #fff0f4;
+    border-color: #f8dce6;
+}
+
+.improvement-card {
+    background: #f2edff;
+    border-color: #e4dafa;
+}
+
+.challenge-card {
+    background: #edf8f1;
+    border-color: #d8eddf;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 700px) {
+    .journal-top-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Elegant Typography */
+
+.journal-header h1,
+.journal-form h2,
+.journal-entries h2,
+.journal-recommendations h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.journal-header h1 {
+    font-size: 36px;
+}
+
+.journal-form h2,
+.journal-entries h2,
+.journal-recommendations h2 {
+    font-size: 23px;
+}
+
+.recommendation-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.journal-form label {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+}
+
+.journal-form button {
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* Elegant Journal Input Styling */
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+    border: 1px solid #e8ddef;
+    background: #fdfbff;
+    border-radius: 12px;
+    padding: 15px;
+    color: #57416f;
+    transition: all 0.25s ease;
+}
+
+.journal-form input:focus,
+.journal-form select:focus,
+.journal-form textarea:focus {
+    outline: none;
+    border-color: #ad8bc9;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(173, 139, 201, 0.12);
+}
+
+.journal-form textarea {
+    line-height: 1.8;
+    min-height: 180px;
+}
+
+.journal-form input::placeholder,
+.journal-form textarea::placeholder {
+    color: #b2a2bf;
+    font-style: italic;
+}
+
+/* Softer Buttons */
+
+.journal-form button {
+    border-radius: 12px;
+    padding: 13px 20px;
+    transition: all 0.25s ease;
+}
+
+.journal-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(101, 67, 143, 0.16);
+}

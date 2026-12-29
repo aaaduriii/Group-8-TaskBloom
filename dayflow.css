@@ -1,0 +1,359 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f7f5fc;
+    color: #34284b;
+}
+
+.dayflow-container {
+    width: min(1150px, 92%);
+    margin: auto;
+    padding: 35px 0;
+}
+
+.dayflow-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.eyebrow,
+.dayflow-welcome > p:first-child {
+    color: #9577c5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.dayflow-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 7px 0;
+    color: #60458b;
+}
+
+.dayflow-header h1 span {
+    color: #b99bdc;
+}
+
+.dayflow-header p:last-child {
+    color: #897e9c;
+    font-size: 14px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #75549f;
+    background: white;
+    padding: 11px 19px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 4px 18px rgba(87, 61, 120, .07);
+}
+
+.dayflow-welcome {
+    position: relative;
+    overflow: hidden;
+    padding: 38px 40px;
+    border-radius: 25px;
+    background: linear-gradient(115deg, #dcd0f2, #eee6fa 60%, #f8eefa);
+    margin-bottom: 35px;
+}
+
+.dayflow-welcome::after {
+    content: "✦";
+    position: absolute;
+    right: 55px;
+    top: 10px;
+    font-size: 100px;
+    color: rgba(255,255,255,.65);
+}
+
+.dayflow-welcome h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 13px 0 7px;
+    color: #59417e;
+}
+
+.dayflow-welcome h3 {
+    font-size: 14px;
+    color: #8168a4;
+    margin-bottom: 12px;
+}
+
+.dayflow-welcome > p:last-child {
+    color: #75658e;
+    font-size: 14px;
+}
+
+.schedule-section {
+    margin-bottom: 38px;
+}
+
+.schedule-section h2,
+.form-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #574174;
+    margin-bottom: 7px;
+}
+
+.section-description,
+.form-card > p {
+    color: #958aa4;
+    font-size: 13px;
+    margin-bottom: 23px;
+    line-height: 1.6;
+}
+
+.schedule-list {
+    margin-top: 22px;
+    border-left: 2px solid #d9c9ee;
+    margin-left: 10px;
+}
+
+.schedule-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 20px;
+    padding: 0 0 28px 24px;
+}
+
+.schedule-item::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    top: 3px;
+    width: 14px;
+    height: 14px;
+    background: #a88acb;
+    border: 3px solid #f7f5fc;
+    border-radius: 50%;
+}
+
+.schedule-time {
+    font-size: 14px;
+    font-weight: 800;
+    color: #72549a;
+}
+
+.schedule-time span {
+    display: block;
+    color: #a196b1;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.schedule-details {
+    padding: 18px 22px;
+    background: rgba(255,255,255,.85);
+    border-radius: 15px;
+    border: 1px solid #eee7f6;
+}
+
+.event-type {
+    color: #a181c7;
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.schedule-details h3 {
+    font-size: 16px;
+    color: #514069;
+    margin: 7px 0;
+}
+
+.schedule-details p {
+    color: #8c809d;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.schedule-details small {
+    display: block;
+    color: #9487a4;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.empty-schedule {
+    padding: 38px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    border: 1px dashed #d8c8e9;
+    margin-top: 20px;
+}
+
+.empty-schedule h3 {
+    color: #70558f;
+    margin-bottom: 9px;
+}
+
+.empty-schedule p {
+    color: #a096ad;
+    font-size: 13px;
+}
+
+.dayflow-forms {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.form-card {
+    background: white;
+    border-radius: 20px;
+    padding: 27px;
+    border: 1px solid #eee8f5;
+    box-shadow: 0 8px 28px rgba(76, 53, 106, .045);
+}
+
+.form-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-card label {
+    color: #76648c;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 13px 0 7px;
+}
+
+.form-card input,
+.form-card select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #e7deef;
+    border-radius: 10px;
+    background: #fcfaff;
+    color: #55436d;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+    border-color: #a98acb;
+    box-shadow: 0 0 0 3px rgba(169,138,203,.12);
+}
+
+.form-card button {
+    margin-top: 22px;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #9675bd, #b29ad7);
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.form-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 17px rgba(126, 92, 166, .2);
+}
+
+.success-message,
+.error-message {
+    padding: 13px 17px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.success-message {
+    background: #e8f5ec;
+    color: #427a54;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #b44c5b;
+}
+
+.dayflow-footer {
+    text-align: center;
+    padding: 35px 0 10px;
+    color: #a399b1;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    .dayflow-container {
+        width: 94%;
+        padding-top: 22px;
+    }
+
+    .dayflow-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .dayflow-header h1 {
+        font-size: 29px;
+    }
+
+    .dayflow-welcome {
+        padding: 28px 23px;
+    }
+
+    .dayflow-welcome h2 {
+        font-size: 24px;
+    }
+
+    .dayflow-welcome::after {
+        right: 15px;
+        font-size: 65px;
+    }
+
+    .dayflow-forms {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-item {
+        grid-template-columns: 1fr;
+        gap: 9px;
+        padding-left: 20px;
+    }
+
+    .schedule-time span {
+        display: inline;
+        margin-left: 8px;
+    }
+
+    .form-card {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 420px) {
+    .dayflow-header {
+        flex-direction: column;
+    }
+
+    .back-link {
+        align-self: flex-start;
+    }
+}

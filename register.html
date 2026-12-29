@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Register | TaskBloom</title>
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Registration and Login CSS -->
+    <link rel="stylesheet" href="auth.css">
+
+</head>
+
+<body class="auth-page">
+
+    <header class="auth-header">
+
+        <a href="index.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    
+
+    <main class="auth-container">
+
+
+        <!-- Left Side Introduction -->
+
+        <section class="auth-intro">
+
+            <div class="auth-decoration">
+                🌷 🌸 ✨
+            </div>
+
+            <p class="small-heading">
+                YOUR LITTLE PRODUCTIVITY SPACE
+            </p>
+
+            <h1>Let's bloom together!</h1>
+
+            <p class="intro-description">
+
+                A little planning, a little progress,
+                a little more happiness.
+
+                Start organizing your life with TaskBloom.
+
+            </p>
+
+
+            <div class="auth-benefits">
+
+                <p>📝 Organize your daily tasks</p>
+
+                <p>🎯 Achieve your goals</p>
+
+                <p>🌱 Build better habits</p>
+
+                <p>⏳ Stay focused and productive</p>
+
+                <p>💜 Grow at your own pace</p>
+
+            </div>
+
+
+            <p class="auth-quote">
+
+                "Small steps make big changes." ♡
+
+            </p>
+
+        </section>
+
+
+        
+
+        <section class="auth-card">
+
+            <div class="auth-heading">
+
+                <div class="auth-icon">🌸</div>
+
+                <h2>Create an Account</h2>
+
+                <p>Start your productivity journey!</p>
+
+            </div>
+
+
+            <form id="registerForm" method="post">
+
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                           id="fullName"
+                           name="fullName"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           required>
+
+                </div>
+
+
+                <!-- Email Address -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email address"
+                           autocomplete="email"
+                           required>
+
+                </div>
+
+
+                <!-- Account Category -->
+
+                <div class="form-group">
+
+                    <label for="category">
+                        Account Type
+                    </label>
+
+                    <select id="category"
+                            name="category"
+                            required>
+
+                        <option value="" disabled selected>
+                            Select your account type
+                        </option>
+
+                        <option value="student">
+                            🎓 Student
+                        </option>
+
+                        <option value="personal">
+                            🌸 Personal Planner
+                        </option>
+
+                        <option value="worker">
+                            💼 Worker
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Worker Profession -->
+
+                <div class="form-group"
+                     id="professionGroup"
+                     hidden>
+
+                    <label for="profession">
+                        Select Your Profession
+                    </label>
+
+                    <select id="profession"
+                            name="profession">
+
+                        <option value="">
+                            Select your profession
+                        </option>
+
+                        <option value="doctor">
+                            Doctor
+                        </option>
+
+                        <option value="teacher">
+                            Teacher
+                        </option>
+
+                        <option value="employee">
+                            Office Employee
+                        </option>
+
+                        <option value="freelancer">
+                            Freelancer
+                        </option>
+
+                        <option value="other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           placeholder="Create a password"
+                           autocomplete="new-password"
+                           minlength="8"
+                           required>
+
+                    <small class="input-hint">
+                        Use at least 8 characters.
+                    </small>
+
+                </div>
+
+
+                <!-- Confirm Password -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input type="password"
+                           id="confirmPassword"
+                           name="confirmPassword"
+                           placeholder="Confirm your password"
+                           autocomplete="new-password"
+                           required>
+
+                </div>
+
+
+                <!-- Show Password -->
+
+                <div class="checkbox-group">
+
+                    <input type="checkbox"
+                           id="showPassword">
+
+                    <label for="showPassword">
+                        Show Password
+                    </label>
+
+                </div>
+
+
+                <!-- Create Account Button -->
+
+                <button type="submit"
+                        class="btn btn-primary auth-btn"
+                        id="registerBtn"
+                        disabled>
+
+                    Create Account ♡
+
+                </button>
+
+
+                <!-- Success or Error Message -->
+
+                <p id="message"
+                   class="form-message"
+                   aria-live="polite">
+                </p>
+
+            </form>
+
+
+            <!-- Login Page Connection -->
+
+            <p class="auth-switch">
+
+                Already have an account?
+
+                <a href="login.html">Login here</a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    
+
+    <footer class="auth-footer">
+
+        <p>
+            Plan. Focus. Grow. Bloom. 🌷
+        </p>
+
+        <p>
+            &copy; 2026 TaskBloom | Made with ♡
+        </p>
+
+    </footer>
+
+    <script src="register.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1208 @@
+
+/* ==========================================
+   TASKBLOOM - MY FOCUS DASHBOARD
+   Soft Lavender | Dreamy Purple
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f0fa;
+    color: #44395f;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background: #ffffff;
+    min-height: 100vh;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #ebe7f5;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 10px;
+    margin-bottom: 55px;
+}
+
+.brand-symbol {
+    font-size: 28px;
+    color: #947bd2;
+}
+
+.sidebar-brand h2 {
+    color: #67549e;
+    font-size: 21px;
+}
+
+.menu-heading {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #aaa0bd;
+    padding: 0 12px;
+    margin-bottom: 15px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar-link {
+    text-decoration: none;
+    color: #827794;
+    padding: 13px 14px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar-link span {
+    font-size: 19px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: #eee9fb;
+    color: #7259b7;
+}
+
+.sidebar-link.active {
+    font-weight: bold;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    background: linear-gradient(145deg, #eee9fc, #f8f5ff);
+    padding: 22px 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.sidebar-moon {
+    font-size: 29px;
+    color: #9278ce;
+    margin-bottom: 12px;
+}
+
+.sidebar-bottom p {
+    font-size: 13px;
+    color: #65548b;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.sidebar-bottom span {
+    font-size: 11px;
+    color: #9b8cb8;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 38px 20px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.topbar-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    color: #a095ba;
+}
+
+.topbar h2 {
+    font-size: 25px;
+    color: #514373;
+    margin-top: 6px;
+}
+
+.today-date {
+    font-size: 13px;
+    color: #85789e;
+    background: #ffffff;
+    padding: 11px 17px;
+    border-radius: 10px;
+}
+
+/* ==========================================
+   WELCOME BANNER
+========================================== */
+
+.welcome-banner {
+    min-height: 205px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255,255,255,0.2), transparent 25%),
+        linear-gradient(115deg, #7563bd, #9682d6 60%, #b8a2e7);
+    border-radius: 19px;
+    padding: 36px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 28px;
+}
+
+.banner-tag {
+    color: #eee7ff;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.7px;
+}
+
+.banner-text h1 {
+    font-size: clamp(25px, 3vw, 35px);
+    color: #ffffff;
+    margin: 14px 0 10px;
+}
+
+.banner-text p {
+    color: #f0eaff;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 440px;
+}
+
+.banner-decoration {
+    position: relative;
+    width: 150px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: #f4eaff;
+    opacity: 0.9;
+    flex-shrink: 0;
+}
+
+.banner-star {
+    position: absolute;
+    font-size: 23px;
+    color: #ffffff;
+}
+
+.star-one {
+    top: 5px;
+    right: 20px;
+}
+
+.star-two {
+    bottom: 15px;
+    left: 12px;
+}
+
+.star-three {
+    top: 25px;
+    left: 5px;
+}
+
+/* ==========================================
+   PROGRESS OVERVIEW
+========================================== */
+
+.progress-overview {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 23px 27px;
+    background: #ffffff;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 1px solid #ece7f5;
+}
+
+.progress-info {
+    flex: 1;
+}
+
+.summary-label,
+.section-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.4px;
+    font-weight: bold;
+    color: #9c8bbd;
+}
+
+.progress-number {
+    display: flex;
+    align-items: baseline;
+    gap: 13px;
+    margin: 10px 0;
+}
+
+.progress-number strong {
+    font-size: 29px;
+    color: #8068c0;
+}
+
+.progress-number span {
+    color: #91869f;
+    font-size: 12px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 9px;
+    background: #eeeaf7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #8872cf, #c2a9ec);
+    transition: width 0.4s ease;
+}
+
+.progress-message {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    max-width: 250px;
+    padding-left: 25px;
+    border-left: 1px solid #eee9f5;
+}
+
+.progress-illustration {
+    font-size: 30px;
+}
+
+.progress-message p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #817394;
+}
+
+/* ==========================================
+   WORKSPACE
+========================================== */
+
+.focus-workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 0.9fr);
+    gap: 28px;
+    align-items: start;
+}
+
+.task-list-section,
+.add-task-section {
+    background: #ffffff;
+    border-radius: 17px;
+    padding: 25px;
+    border: 1px solid #ece7f5;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 23px;
+}
+
+.section-heading h2,
+.add-task-heading h2 {
+    font-size: 21px;
+    color: #514373;
+    margin-top: 7px;
+}
+
+.task-count {
+    color: #816bb9;
+    background: #f0ecfa;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   TASK LIST
+========================================== */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 15px;
+    border-bottom: 1px solid #eeeaf5;
+    border-left: 3px solid #b09add;
+    background: #fdfcff;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.task-card:hover {
+    background: #f7f4fd;
+    border-left-color: #8068c0;
+}
+
+.task-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-details h3 {
+    font-size: 14px;
+    color: #514373;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.task-details p {
+    font-size: 12px;
+    color: #9287a2;
+    line-height: 1.5;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.priority,
+.carried-label {
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.priority.low {
+    background: #e6f5ed;
+    color: #4d9872;
+}
+
+.priority.medium {
+    background: #fff2df;
+    color: #b4853d;
+}
+
+.priority.high {
+    background: #fce8ed;
+    color: #c06b86;
+}
+
+.carried-label {
+    background: #eee9fb;
+    color: #816bb9;
+}
+
+/* Task Buttons */
+
+.task-card form {
+    flex-shrink: 0;
+}
+
+.complete-button,
+.reopen-button {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.complete-button {
+    background: #e8e1f8;
+    color: #725bb0;
+}
+
+.complete-button:hover {
+    background: #d9cef1;
+}
+
+.reopen-button {
+    background: #f0edf6;
+    color: #817394;
+}
+
+.reopen-button:hover {
+    background: #e6e0f1;
+}
+
+.task-card.completed {
+    background: #faf9fc;
+    border-left-color: #9ac6ac;
+}
+
+.task-card.completed h3 {
+    text-decoration: line-through;
+    color: #a69db4;
+}
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.empty-state {
+    padding: 55px 15px;
+    text-align: center;
+    background: #faf9fe;
+    border-radius: 13px;
+}
+
+.empty-illustration {
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.empty-state h3 {
+    color: #665486;
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.empty-state p {
+    color: #998eaa;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   ADD TASK
+========================================== */
+
+.add-task-heading {
+    margin-bottom: 22px;
+}
+
+.add-task-heading p {
+    color: #9387a5;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 9px;
+}
+
+.add-task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.add-task-form label {
+    color: #665780;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.add-task-form input,
+.add-task-form textarea,
+.add-task-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e9e3f2;
+    background: #faf9fd;
+    color: #514373;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.add-task-form input:focus,
+.add-task-form textarea:focus,
+.add-task-form select:focus {
+    border-color: #a18bd9;
+    box-shadow: 0 0 0 3px rgba(161, 139, 217, 0.12);
+}
+
+.add-task-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.add-task-form input::placeholder,
+.add-task-form textarea::placeholder {
+    color: #b0a6bd;
+}
+
+.add-task-button {
+    border: none;
+    background: linear-gradient(110deg, #7965bd, #a18bd9);
+    color: #ffffff;
+    padding: 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: 0.2s;
+}
+
+.add-task-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(121, 101, 189, 0.22);
+}
+
+.error-message {
+    background: #fff0f2;
+    color: #bb5e78;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   FOCUS NOTE & FOOTER
+========================================== */
+
+.focus-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f5f1fc;
+    padding: 13px;
+    border-radius: 10px;
+    margin-top: 22px;
+}
+
+.focus-note span {
+    font-size: 20px;
+    color: #947bc9;
+}
+
+.focus-note p {
+    font-size: 11px;
+    color: #83739f;
+}
+
+.dashboard-footer {
+    text-align: center;
+    color: #a69bb7;
+    font-size: 11px;
+    padding: 28px 0 10px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1050px) {
+    .main-content {
+        padding: 25px;
+    }
+
+    .focus-workspace {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-message {
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 700px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 15px 18px;
+        border-right: none;
+        border-bottom: 1px solid #ebe7f5;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .menu-heading,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .sidebar-link {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .today-date {
+        font-size: 10px;
+        padding: 9px;
+    }
+
+    .welcome-banner {
+        min-height: 180px;
+        padding: 25px 22px;
+    }
+
+    .banner-decoration {
+        width: 85px;
+        font-size: 65px;
+    }
+
+    .banner-text p {
+        font-size: 12px;
+    }
+
+    .progress-overview {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .progress-message {
+        max-width: none;
+        border-left: none;
+        border-top: 1px solid #eee9f5;
+        padding: 15px 0 0;
+    }
+
+    .task-list-section,
+    .add-task-section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .task-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .task-card form,
+    .task-card form button {
+        width: 100%;
+    }
+
+    .progress-number {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
+
+/* BLOOM POINTS */
+
+.bloom-level-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(110deg, #ffffff, #f0eafb);
+    border: 1px solid #e7dff4;
+    border-radius: 16px;
+    padding: 20px 25px;
+    margin-bottom: 28px;
+}
+
+.bloom-icon {
+    font-size: 38px;
+    color: #987acb;
+}
+
+.bloom-info {
+    min-width: 150px;
+}
+
+.bloom-label {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    color: #9b88bb;
+    font-weight: bold;
+}
+
+.bloom-info h2 {
+    color: #66518e;
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.bloom-info p {
+    font-size: 12px;
+    color: #927bb7;
+}
+
+.bloom-progress {
+    flex: 1;
+    margin-left: auto;
+}
+
+.bloom-progress-text {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 11px;
+    color: #8b7a9f;
+    margin-bottom: 9px;
+}
+
+.bloom-progress-text strong {
+    color: #8068b5;
+}
+
+.bloom-track {
+    height: 8px;
+    background: #e4dcf1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bloom-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #9579ca, #c5a9e8);
+    border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+    .bloom-level-section {
+        flex-wrap: wrap;
+        padding: 18px;
+    }
+
+    .bloom-progress {
+        flex-basis: 100%;
+    }
+}
+
+/* ==================================
+   DAYFLOW - WORKDAY PLANNER
+================================== */
+
+.dayflow-section {
+    background: linear-gradient(135deg, #ffffff, #f8f5ff);
+    border: 1px solid #e8ddf8;
+    border-radius: 22px;
+    padding: 28px;
+    margin: 30px 0;
+    box-shadow: 0 8px 25px rgba(111, 78, 150, 0.06);
+}
+
+.dayflow-section .section-heading {
+    margin-bottom: 22px;
+}
+
+.dayflow-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.dayflow-empty {
+    text-align: center;
+    padding: 35px 15px;
+    background: #fbf9ff;
+    border: 1px dashed #d8c7ef;
+    border-radius: 16px;
+}
+
+.dayflow-empty span {
+    font-size: 38px;
+}
+
+.dayflow-empty h3 {
+    color: #51416d;
+    margin: 10px 0;
+}
+
+.dayflow-empty p {
+    color: #89809b;
+    font-size: 14px;
+}
+
+.dayflow-item {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #eee6f7;
+    border-left: 4px solid #aa8bd4;
+    border-radius: 14px;
+}
+
+.dayflow-time {
+    min-width: 95px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #70558f;
+}
+
+.dayflow-time strong {
+    font-size: 15px;
+}
+
+.dayflow-time span {
+    font-size: 12px;
+    color: #9990a7;
+}
+
+.dayflow-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dayflow-type {
+    color: #9875c0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.dayflow-details h3 {
+    color: #40334f;
+    font-size: 16px;
+}
+
+.dayflow-details p,
+.dayflow-details span,
+.dayflow-details small {
+    color: #898096;
+    font-size: 13px;
+}
+
+.dayflow-forms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dayflow-form-card {
+    background: #ffffff;
+    border: 1px solid #eee5f7;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.dayflow-form-card h3 {
+    color: #59436f;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.dayflow-form-card > p {
+    color: #93899f;
+    font-size: 13px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.dayflow-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.dayflow-form-card label {
+    color: #63566f;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 7px;
+}
+
+.dayflow-form-card input,
+.dayflow-form-card textarea,
+.dayflow-form-card select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #e5dced;
+    border-radius: 10px;
+    background: #fdfbff;
+    color: #51445f;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.dayflow-form-card textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+.dayflow-form-card input:focus,
+.dayflow-form-card textarea:focus,
+.dayflow-form-card select:focus {
+    border-color: #a98bd0;
+    box-shadow: 0 0 0 3px rgba(169, 139, 208, 0.12);
+}
+
+.dayflow-form-card button {
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #9879c0, #b49bd8);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.dayflow-form-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(130, 99, 174, 0.2);
+}
+
+@media (max-width: 800px) {
+    .dayflow-forms {
+        grid-template-columns: 1fr;
+    }
+
+    .dayflow-section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dayflow-item {
+        gap: 12px;
+        padding: 13px;
+    }
+
+    .dayflow-time {
+        min-width: 78px;
+    }
+}
+
+/* DAYFLOW CONFLICT WARNING */
+
+.dayflow-conflict-warning {
+    background: #fff4f2;
+    border: 1px solid #f2c5bd;
+    border-left: 4px solid #e58b7d;
+    border-radius: 13px;
+    padding: 18px;
+    margin-bottom: 20px;
+    color: #8b4942;
+}
+
+.dayflow-conflict-warning strong {
+    font-size: 15px;
+}
+
+.dayflow-conflict-warning p {
+    font-size: 13px;
+    margin: 7px 0 12px;
+}
+
+.conflict-item {
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 7px;
+    font-size: 13px;
+}
+.dayflow-forms .dayflow-form-card:nth-child(2) {
+    display: none;
+}
+
+
+/* ==========================================
+   WEEKLY ROUTINE - FIXED COMPACT LAYOUT
+========================================== */
+
+.dayflow-forms {
+    display: block !important;
+    width: 100% !important;
+}
+
+.dayflow-forms .dayflow-form-card:first-child {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 25px 30px !important;
+}
+
+.dayflow-form-card form {
+    display: grid !important;
+    grid-template-columns: 120px minmax(0, 1fr) 120px minmax(0, 1fr) !important;
+    gap: 12px 16px !important;
+    align-items: center !important;
+}
+
+.dayflow-form-card form input[type="hidden"] {
+    display: none !important;
+}
+
+/* Title */
+.dayflow-form-card form > label:nth-of-type(1) {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.dayflow-form-card form > input[name="routine_title"] {
+    grid-row: 1;
+    grid-column: 2 / 5;
+}
+
+/* Description */
+.dayflow-form-card form > label:nth-of-type(2) {
+    grid-row: 2;
+    grid-column: 1;
+}
+
+.dayflow-form-card form > textarea[name="routine_description"] {
+    grid-row: 2;
+    grid-column: 2 / 5;
+    min-height: 55px !important;
+}
+
+/* Day and Start Time */
+.dayflow-form-card form > label:nth-of-type(3) {
+    grid-row: 3;
+    grid-column: 1;
+}
+
+.dayflow-form-card form > select[name="day_of_week"] {
+    grid-row: 3;
+    grid-column: 2;
+}
+
+.dayflow-form-card form > label:nth-of-type(4) {
+    grid-row: 3;
+    grid-column: 3;
+}
+
+.dayflow-form-card form > input[name="routine_start"] {
+    grid-row: 3;
+    grid-column: 4;
+}
+
+/* End Time and Location */
+.dayflow-form-card form > label:nth-of-type(5) {
+    grid-row: 4;
+    grid-column: 1;
+}
+
+.dayflow-form-card form > input[name="routine_end"] {
+    grid-row: 4;
+    grid-column: 2;
+}
+
+.dayflow-form-card form > label:nth-of-type(6) {
+    grid-row: 4;
+    grid-column: 3;
+}
+
+.dayflow-form-card form > input[name="routine_location"] {
+    grid-row: 4;
+    grid-column: 4;
+}
+
+/* Reminder */
+.dayflow-form-card form > label:nth-of-type(7) {
+    grid-row: 5;
+    grid-column: 1;
+}
+
+.dayflow-form-card form > select[name="routine_reminder"] {
+    grid-row: 5;
+    grid-column: 2;
+}
+
+/* Save button */
+.dayflow-form-card form > button {
+    grid-row: 6;
+    grid-column: 2 / 5;
+    margin-top: 3px !important;
+    padding: 12px !important;
+}
+
+.dayflow-form-card input,
+.dayflow-form-card select,
+.dayflow-form-card textarea {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+}
+
+.dayflow-form-card label {
+    margin: 0 !important;
+    font-size: 12px !important;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .dayflow-form-card form {
+        grid-template-columns: 1fr !important;
+        gap: 7px !important;
+    }
+
+    .dayflow-form-card form > label,
+    .dayflow-form-card form > input,
+    .dayflow-form-card form > select,
+    .dayflow-form-card form > textarea,
+    .dayflow-form-card form > button {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+
+    .dayflow-form-card form > label {
+        margin-top: 8px !important;
+    }
+}

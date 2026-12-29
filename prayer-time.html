@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prayer Time | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="prayer-time.css">
+</head>
+
+<body class="dashboard-page">
+
+    <aside class="sidebar">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <p class="sidebar-subtitle">
+            Your little productivity space
+        </p>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">🎓</div>
+            <h3 id="sidebarName">Student</h3>
+            <p>Student Account</p>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <p class="menu-heading">MY PLANNER</p>
+
+            <a href="student.html">🏠 Dashboard</a>
+            <a href="daily-routine.php">📝 Daily Routine</a>
+            <a href="monthly-goal.html">🎯 Monthly Goals</a>
+            <a href="yearly-goal.html">🌟 Yearly Goals</a>
+            <a href="weekly-progress.html">📊 Weekly Progress</a>
+            <a href="focus.html">⏳ Focus Mode</a>
+
+            <p class="menu-heading">ACADEMIC SPACE</p>
+
+            <a href="study-planner.html">📚 Study Planner</a>
+            <a href="study-timer.html">⏱️ Study Timer</a>
+            <a href="study-progress.html">📈 Study Progress</a>
+            <a href="class-routine.html">🏫 Class Routine</a>
+            <a href="assignments.html">📋 Assignment Tracker</a>
+            <a href="exams.html">🗓️ Exam Countdown</a>
+
+            <p class="menu-heading">DAILY ESSENTIALS</p>
+
+            <a href="weather.html">🌤️ Weather Update</a>
+            <a href="prayer-time.html" class="active">🕌 Prayer Time</a>
+            <a href="water-reminder.html">💧 Water Reminder</a>
+            <a href="reminder.html">🔔 Smart Reminder</a>
+
+            <p class="menu-heading">ACCOUNT</p>
+
+            <a href="profile.html">⚙️ Profile & Settings</a>
+
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            ↪ Logout
+        </button>
+
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+
+            <div>
+                <h2>Prayer Time 🕌</h2>
+                <p id="currentDate"></p>
+            </div>
+
+            <div class="dashboard-header-icons">
+                <a href="student.html">🏠</a>
+            </div>
+
+        </header>
+
+        <section class="welcome-banner">
+
+            <div>
+                <p class="small-heading">
+                    DAILY SPIRITUAL REMINDER ✨
+                </p>
+
+                <h1>
+                    Prayer Time
+                    🌙
+                </h1>
+
+                <p>
+                    Stay connected with your daily prayers.
+                </p>
+
+                <p class="welcome-motivation">
+                    Take a moment for peace and gratitude. ♡
+                </p>
+            </div>
+
+            <div class="welcome-emoji">
+                🕌🌸
+            </div>
+
+        </section>
+
+        <section class="dashboard-card prayer-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Today's Prayer Schedule</h2>
+
+                <p>
+                    Your daily prayer times based on your location.
+                </p>
+
+            </div>
+
+            <p class="prayer-status" data-prayer-status>
+                Finding your location...
+            </p>
+
+            <div class="prayer-grid">
+
+                <div class="prayer-item">
+                    <div>🌅</div>
+                    <h3>Fajr</h3>
+                    <p data-prayer-time="Fajr">--:--</p>
+                </div>
+
+                <div class="prayer-item">
+                    <div>☀️</div>
+                    <h3>Dhuhr</h3>
+                    <p data-prayer-time="Dhuhr">--:--</p>
+                </div>
+
+                <div class="prayer-item">
+                    <div>🌤️</div>
+                    <h3>Asr</h3>
+                    <p data-prayer-time="Asr">--:--</p>
+                </div>
+
+                <div class="prayer-item">
+                    <div>🌇</div>
+                    <h3>Maghrib</h3>
+                    <p data-prayer-time="Maghrib">--:--</p>
+                </div>
+
+                <div class="prayer-item">
+                    <div>🌙</div>
+                    <h3>Isha</h3>
+                    <p data-prayer-time="Isha">--:--</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="dashboard-card">
+
+            <h2>🌷 A Gentle Reminder</h2>
+
+            <p>
+                Make time for prayer in your busy daily routine.
+                Every prayer is an opportunity to pause,
+                reflect and reconnect.
+            </p>
+
+        </section>
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Plan. Focus. Grow. Bloom.</p>
+
+            <p>&copy; 2026 TaskBloom | Made with ♡</p>
+
+        </footer>
+
+    </main>
+
+    <script src="student.js"></script>
+    <script src="prayer-time.js"></script>
+
+</body>
+</html>

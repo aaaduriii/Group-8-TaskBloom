@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Countdown | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="student.html" class="back-home">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="feature-main">
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE EXAM SPACE ✨
+                </p>
+
+                <h1>My Exam Countdown 🗓️</h1>
+
+                <p>
+                    Prepare a little today,
+                    shine a little tomorrow.
+                </p>
+
+                <p class="welcome-motivation">
+
+                    Keep believing in yourself,
+                    <span id="examStudentName">Student</span>! ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                📖🌷
+            </div>
+
+        </section>
+
+
+        <!-- 3. EXAM STATISTICS -->
+
+        <section class="planner-stats">
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Total Exams</h3>
+
+                <p id="totalExams">0</p>
+
+            </article>
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">⏳</div>
+
+                <h3>Upcoming Exams</h3>
+
+                <p id="upcomingExamsCount">0</p>
+
+            </article>
+
+            <article class="dashboard-stat mint-card">
+
+                <div class="stat-icon">📖</div>
+
+                <h3>Past Exams</h3>
+
+                <p id="pastExamsCount">0</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. NEXT EXAM COUNTDOWN -->
+
+        <section class="exam-countdown-banner">
+
+            <p class="small-heading">
+                YOUR NEXT EXAM 🌸
+            </p>
+
+            <h2 id="countdownExamSubject">
+                No Upcoming Exam
+            </h2>
+
+            <p id="countdownExamDetails">
+                Add an exam to start your countdown.
+            </p>
+
+
+            <div class="exam-countdown-grid">
+
+                <div class="countdown-unit">
+
+                    <h2 id="countdownDays">00</h2>
+
+                    <p>Days</p>
+
+                </div>
+
+                <div class="countdown-unit">
+
+                    <h2 id="countdownHours">00</h2>
+
+                    <p>Hours</p>
+
+                </div>
+
+                <div class="countdown-unit">
+
+                    <h2 id="countdownMinutes">00</h2>
+
+                    <p>Minutes</p>
+
+                </div>
+
+                <div class="countdown-unit">
+
+                    <h2 id="countdownSeconds">00</h2>
+
+                    <p>Seconds</p>
+
+                </div>
+
+            </div>
+
+
+            <p id="examCountdownMessage">
+
+                Every little effort matters. 🌷
+
+            </p>
+
+        </section>
+
+
+        <!-- 5. ADD EXAM FORM -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2 id="examFormTitle">
+                    Add a New Exam 📖
+                </h2>
+
+                <p>
+                    Organize your exams and prepare ahead.
+                </p>
+
+            </div>
+
+
+            <form id="examForm" class="planner-form">
+
+                <!-- Exam Name -->
+
+                <div class="form-group">
+
+                    <label for="examName">
+                        Exam Name
+                    </label>
+
+                    <input type="text"
+                           id="examName"
+                           placeholder="Example: Semester Final"
+                           maxlength="150"
+                           required>
+
+                </div>
+
+
+                <!-- Subject -->
+
+                <div class="form-group">
+
+                    <label for="examSubject">
+                        Subject Name
+                    </label>
+
+                    <input type="text"
+                           id="examSubject"
+                           placeholder="Example: Web Technology"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- Course Code -->
+
+                <div class="form-group">
+
+                    <label for="examCourseCode">
+                        Course Code
+                    </label>
+
+                    <input type="text"
+                           id="examCourseCode"
+                           placeholder="Example: CSE 3101"
+                           maxlength="30">
+
+                </div>
+
+
+                <!-- Exam Type -->
+
+                <div class="form-group">
+
+                    <label for="examType">
+                        Exam Type
+                    </label>
+
+                    <select id="examType">
+
+                        <option value="Midterm">
+                            Midterm
+                        </option>
+
+                        <option value="Final">
+                            Final
+                        </option>
+
+                        <option value="Quiz">
+                            Quiz
+                        </option>
+
+                        <option value="Class Test">
+                            Class Test
+                        </option>
+
+                        <option value="Practical">
+                            Practical
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Exam Date -->
+
+                <div class="form-group">
+
+                    <label for="examDate">
+                        Exam Date
+                    </label>
+
+                    <input type="date"
+                           id="examDate"
+                           required>
+
+                </div>
+
+
+                <!-- Exam Time -->
+
+                <div class="form-group">
+
+                    <label for="examTime">
+                        Exam Time
+                    </label>
+
+                    <input type="time"
+                           id="examTime"
+                           required>
+
+                </div>
+
+
+                <!-- Room Number -->
+
+                <div class="form-group">
+
+                    <label for="examRoom">
+                        Room Number
+                    </label>
+
+                    <input type="text"
+                           id="examRoom"
+                           placeholder="Example: Room 302"
+                           maxlength="50">
+
+                </div>
+
+
+                <!-- Preparation Progress -->
+
+                <div class="form-group">
+
+                    <label for="examPreparation">
+                        Preparation Progress
+                    </label>
+
+                    <input type="number"
+                           id="examPreparation"
+                           min="0"
+                           max="100"
+                           step="1"
+                           value="0"
+                           required>
+
+                    <small id="preparationStatus">
+                        Not Started — 0%
+                    </small>
+
+                </div>
+
+
+                <!-- Exam Syllabus -->
+
+                <div class="form-group full-width">
+
+                    <label for="examSyllabus">
+                        Syllabus / Notes
+                    </label>
+
+                    <textarea id="examSyllabus"
+                              rows="4"
+                              maxlength="1500"
+                              placeholder="Write your exam syllabus and important topics..."></textarea>
+
+                </div>
+
+
+                <!-- Form Buttons -->
+
+                <div class="planner-actions full-width">
+
+                    <button type="submit"
+                            id="saveExamBtn"
+                            class="btn btn-primary"
+                            disabled>
+
+                        + Add Exam
+
+                    </button>
+
+                    <button type="button"
+                            id="cancelExamEdit"
+                            class="btn btn-outline"
+                            hidden>
+
+                        Cancel Edit
+
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <p id="examMessage"
+               class="dashboard-message"
+               aria-live="polite">
+
+            </p>
+
+        </section>
+
+
+        <!-- 6. EXAM LIST -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>My Exams 📚</h2>
+
+                <p>
+                    Keep track of your examination schedule.
+                </p>
+
+            </div>
+
+
+            <!-- Search and Filter -->
+
+            <div class="exam-filters">
+
+                <div class="form-group">
+
+                    <label for="examSearch">
+                        Search Exam
+                    </label>
+
+                    <input type="search"
+                           id="examSearch"
+                           placeholder="Search by subject or exam name">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="examFilter">
+                        Filter Exams
+                    </label>
+
+                    <select id="examFilter">
+
+                        <option value="all">
+                            All Exams
+                        </option>
+
+                        <option value="upcoming">
+                            Upcoming Exams
+                        </option>
+
+                        <option value="past">
+                            Past Exams
+                        </option>
+
+                        <option value="ready">
+                            Fully Prepared
+                        </option>
+
+                        <option value="not-ready">
+                            Preparation Incomplete
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Exam Cards -->
+
+            <div id="examList" class="exam-card-grid">
+
+            </div>
+
+        </section>
+
+
+        <!-- 7. PAGE NAVIGATION -->
+
+        <section class="study-progress-link">
+
+            <h2>Prepare today, bloom tomorrow! 🌱</h2>
+
+            <p>
+                Make a study plan and prepare for your exams.
+            </p>
+
+            <div class="timer-navigation">
+
+                <a href="study-planner.html"
+                   class="btn btn-primary">
+
+                    📚 Study Planner
+
+                </a>
+
+                <a href="study-timer.html"
+                   class="btn btn-outline">
+
+                    ⏱️ Study Timer
+
+                </a>
+
+                <a href="student.html"
+                   class="btn btn-outline">
+
+                    Dashboard
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 8. FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Prepare. Focus. Grow. Bloom.</p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="exams.js"></script>
+
+</body>
+
+</html>
