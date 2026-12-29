@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="student.html" class="back-home">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="feature-main">
+
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE LEARNING SPACE ✨
+                </p>
+
+                <h1>My Study Planner 📚</h1>
+
+                <p>
+                    Small lessons today,
+                    big achievements tomorrow.
+                </p>
+
+                <p class="welcome-motivation">
+
+                    Happy learning,
+                    <span id="plannerStudentName">Student</span>! ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                📖🌸
+            </div>
+
+        </section>
+
+
+        <!-- 3. STUDY STATISTICS -->
+
+        <section class="planner-stats">
+
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Total Study Plans</h3>
+
+                <p id="totalPlans">0</p>
+
+            </article>
+
+
+            <article class="dashboard-stat mint-card">
+
+                <div class="stat-icon">✅</div>
+
+                <h3>Completed Plans</h3>
+
+                <p id="completedPlans">0</p>
+
+            </article>
+
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">⏳</div>
+
+                <h3>Pending Plans</h3>
+
+                <p id="pendingPlans">0</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. ADD STUDY TASK FORM -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2 id="plannerFormTitle">
+                    Add a Study Task 🌸
+                </h2>
+
+                <p>
+                    Make a little plan for your learning journey.
+                </p>
+
+            </div>
+
+
+            <form id="studyPlanForm" class="planner-form">
+
+
+                <!-- Subject -->
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Subject Name
+                    </label>
+
+                    <input type="text"
+                           id="subject"
+                           placeholder="Example: Web Technology"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <!-- Topic -->
+
+                <div class="form-group">
+
+                    <label for="topic">
+                        Topic / Chapter
+                    </label>
+
+                    <input type="text"
+                           id="topic"
+                           placeholder="Example: HTML Forms"
+                           maxlength="150"
+                           required>
+
+                </div>
+
+
+                <!-- Study Date -->
+
+                <div class="form-group">
+
+                    <label for="studyDate">
+                        Study Date
+                    </label>
+
+                    <input type="date"
+                           id="studyDate"
+                           required>
+
+                </div>
+
+
+                <!-- Target Duration -->
+
+                <div class="form-group">
+
+                    <label for="targetMinutes">
+                        Target Duration (Minutes)
+                    </label>
+
+                    <input type="number"
+                           id="targetMinutes"
+                           placeholder="Example: 30"
+                           min="1"
+                           max="480"
+                           step="1"
+                           required>
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="form-group full-width">
+
+                    <label for="studyDescription">
+                        Description
+                    </label>
+
+                    <textarea id="studyDescription"
+                              rows="4"
+                              maxlength="500"
+                              placeholder="What do you want to learn?"></textarea>
+
+                </div>
+
+
+                <!-- Buttons -->
+
+                <div class="planner-actions full-width">
+
+                    <button type="submit"
+                            id="savePlanBtn"
+                            class="btn btn-primary"
+                            disabled>
+
+                        + Add Study Task
+
+                    </button>
+
+
+                    <button type="button"
+                            id="cancelEditBtn"
+                            class="btn btn-outline"
+                            hidden>
+
+                        Cancel Edit
+
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <p id="plannerMessage"
+               class="dashboard-message"
+               aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- 5. STUDY TASK LIST -->
+
+        <section class="dashboard-card">
+
+            <div class="planner-list-heading">
+
+                <div>
+
+                    <h2>My Study Tasks 📖</h2>
+
+                    <p>Keep track of your learning plans.</p>
+
+                </div>
+
+
+                <!-- Filter Study Tasks -->
+
+                <div class="planner-filter">
+
+                    <label for="filterPlans">
+                        Filter Tasks
+                    </label>
+
+                    <select id="filterPlans">
+
+                        <option value="all">
+                            All Tasks
+                        </option>
+
+                        <option value="today">
+                            Today's Tasks
+                        </option>
+
+                        <option value="pending">
+                            Pending Tasks
+                        </option>
+
+                        <option value="completed">
+                            Completed Tasks
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- JavaScript displays study tasks here -->
+
+            <div id="studyPlanList"
+                 class="study-plan-list">
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. STUDY PROGRESS LINK -->
+
+        <section class="study-progress-link">
+
+            <h2>Watch yourself grow! 🌱</h2>
+
+            <p>
+                Check your study hours,
+                completed tasks and learning progress.
+            </p>
+
+            <a href="study-progress.html"
+               class="btn btn-primary">
+
+                View Study Progress 📈
+
+            </a>
+
+        </section>
+
+
+        <!-- 7. FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Learn a little, grow a little.</p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="study-planner.js"></script>
+
+</body>
+
+</html>

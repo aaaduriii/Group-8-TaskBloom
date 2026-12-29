@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+
+
+    <aside class="sidebar">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <p class="sidebar-subtitle">
+            Your little productivity space
+        </p>
+
+
+        <!-- Student Profile -->
+
+        <div class="sidebar-profile">
+
+            <div class="profile-avatar">🎓</div>
+
+            <h3 id="sidebarName">Student</h3>
+
+            <p>Student Account</p>
+
+        </div>
+
+
+        <!-- Navigation Menu -->
+
+        <nav class="sidebar-menu">
+
+            <p class="menu-heading">
+                MY PLANNER
+            </p>
+
+            <a href="student.html" class="active">
+                🏠 Dashboard
+            </a>
+
+            <a href="daily-routine.php">
+                📝 Daily Routine
+            </a>
+
+            <a href="monthly-goal.html">
+                🎯 Monthly Goals
+            </a>
+
+            <a href="yearly-goal.html">
+                🌟 Yearly Goals
+            </a>
+
+            <a href="weekly-progress.html">
+                📊 Weekly Progress
+            </a>
+
+            <a href="focus.html">
+                ⏳ Focus Mode
+            </a>
+
+
+            <!-- Student Features -->
+
+            <p class="menu-heading">
+                ACADEMIC SPACE
+            </p>
+
+            <a href="study-planner.html">
+                📚 Study Planner
+            </a>
+
+            <a href="study-timer.html">
+                ⏱️ Study Timer
+            </a>
+
+            <a href="study-progress.html">
+                📈 Study Progress
+            </a>
+
+            <a href="class-routine.html">
+                🏫 Class Routine
+            </a>
+
+            <a href="assignments.html">
+                📋 Assignment Tracker
+            </a>
+
+            <a href="exams.html">
+                🗓️ Exam Countdown
+            </a>
+
+
+            <!-- Common Features -->
+
+            <p class="menu-heading">
+                DAILY ESSENTIALS
+            </p>
+
+            <a href="weather.html">
+                🌤️ Weather Update
+            </a>
+
+            <a href="prayer-time.html">
+                🕌 Prayer Time
+            </a>
+
+            <a href="water-reminder.html">
+                💧 Water Reminder
+            </a>
+
+            <a href="reminder.html">
+                🔔 Smart Reminder
+            </a>
+
+
+            <p class="menu-heading">
+                ACCOUNT
+            </p>
+
+            <a href="profile.html">
+                ⚙️ Profile & Settings
+            </a>
+
+        </nav>
+
+
+        <!-- Logout -->
+
+        <button id="logoutBtn"
+                class="logout-btn">
+
+            ↪ Logout
+
+        </button>
+
+    </aside>
+
+
+    
+
+    <main class="dashboard-main">
+
+
+        <!-- Top Header -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <h2>Student Dashboard</h2>
+
+                <p id="currentDate"></p>
+
+            </div>
+
+            <div class="dashboard-header-icons">
+
+                <a href="reminder.html"
+                   aria-label="Reminders">
+
+                    🔔
+
+                </a>
+
+                <a href="profile.html"
+                   aria-label="Profile">
+
+                    🎓
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+        
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE STUDENT SPACE ✨
+                </p>
+
+                <h1>
+
+                    Hello,
+                    <span id="studentName">Student</span>!
+                    🌸
+
+                </h1>
+
+                <p>
+
+                    Learn a little, grow a little,
+                    every day.
+
+                </p>
+
+                <p class="welcome-motivation">
+
+                    Small steps make big changes. ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+
+                📚🌷
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="stats-container">
+
+
+            <!-- Daily Tasks -->
+
+            <a href="daily-routine.php"
+               class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📝</div>
+
+                <h3>Today's Tasks</h3>
+
+                <p id="dailyTaskCount">0 / 0</p>
+
+                <small>Completed / Total</small>
+
+            </a>
+
+
+            <!-- Study Time -->
+
+            <a href="study-progress.html"
+               class="dashboard-stat pink-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Today's Study Time</h3>
+
+                <p id="todayStudyTime">0 min</p>
+
+                <small>Keep growing!</small>
+
+            </a>
+
+
+            <!-- Assignments -->
+
+            <a href="assignments.html"
+               class="dashboard-stat mint-card">
+
+                <div class="stat-icon">📋</div>
+
+                <h3>Pending Assignments</h3>
+
+                <p id="pendingAssignments">0</p>
+
+                <small>Complete before deadline</small>
+
+            </a>
+
+
+            <!-- Next Exam -->
+
+            <a href="exams.html"
+               class="dashboard-stat cream-card">
+
+                <div class="stat-icon">🗓️</div>
+
+                <h3>Next Exam</h3>
+
+                <p id="nextExamDays">None</p>
+
+                <small id="nextExamName">
+                    No upcoming exam
+                </small>
+
+            </a>
+
+        </section>
+
+
+        
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Today's Study Progress 📈</h2>
+
+                <p>
+                    Every minute brings you closer
+                    to your goal.
+                </p>
+
+            </div>
+
+            <div class="study-overview">
+
+                <div>
+
+                    <h3 id="studyPercentage">
+                        0%
+                    </h3>
+
+                    <p id="studyProgressText">
+                        0 of 120 minutes studied
+                    </p>
+
+                </div>
+
+                <div class="study-overview-icon">
+                    🌱
+                </div>
+
+            </div>
+
+
+            <!-- Progress Bar -->
+
+            <progress id="studyProgressBar"
+                      class="study-progress-bar"
+                      value="0"
+                      max="100">
+
+            </progress>
+
+            <div class="overview-actions">
+
+                <a href="study-planner.html"
+                   class="btn btn-primary">
+
+                    Plan Study
+
+                </a>
+
+                <a href="study-progress.html"
+                   class="btn btn-outline">
+
+                    View Progress
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>My Academic Space 🎓</h2>
+
+                <p>
+
+                    Everything you need for a
+                    beautiful academic journey.
+
+                </p>
+
+            </div>
+
+
+            <div class="academic-grid">
+
+
+                <!-- Study Planner -->
+
+                <a href="study-planner.html"
+                   class="academic-card lavender-card">
+
+                    <div class="academic-icon">📚</div>
+
+                    <h3>Study Planner</h3>
+
+                    <p>
+                        Plan your subjects and chapters.
+                    </p>
+
+                    <span>Open Planner →</span>
+
+                </a>
+
+
+                <!-- Study Timer -->
+
+                <a href="study-timer.html"
+                   class="academic-card pink-card">
+
+                    <div class="academic-icon">⏱️</div>
+
+                    <h3>Study Timer</h3>
+
+                    <p>
+                        Set a study timer and stay focused.
+                    </p>
+
+                    <span>Start Studying →</span>
+
+                </a>
+
+
+                <!-- Study Progress -->
+
+                <a href="study-progress.html"
+                   class="academic-card mint-card">
+
+                    <div class="academic-icon">📈</div>
+
+                    <h3>Study Progress</h3>
+
+                    <p>
+                        Track study hours and improvement.
+                    </p>
+
+                    <span>View Progress →</span>
+
+                </a>
+
+
+                <!-- Class Routine -->
+
+                <a href="class-routine.html"
+                   class="academic-card blue-card">
+
+                    <div class="academic-icon">🏫</div>
+
+                    <h3>Class Routine</h3>
+
+                    <p>
+                        Manage your weekly class schedule.
+                    </p>
+
+                    <span>View Routine →</span>
+
+                </a>
+
+
+                <!-- Assignment Tracker -->
+
+                <a href="assignments.html"
+                   class="academic-card cream-card">
+
+                    <div class="academic-icon">📋</div>
+
+                    <h3>Assignment Tracker</h3>
+
+                    <p>
+                        Manage assignments and deadlines.
+                    </p>
+
+                    <span>View Assignments →</span>
+
+                </a>
+
+
+                <!-- Exam Countdown -->
+
+                <a href="exams.html"
+                   class="academic-card pink-card">
+
+                    <div class="academic-icon">🗓️</div>
+
+                    <h3>Exam Countdown</h3>
+
+                    <p>
+                        Prepare for your upcoming exams.
+                    </p>
+
+                    <span>View Exams →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Today's Study Plan 📖</h2>
+
+                <p>
+                    Your planned study tasks for today.
+                </p>
+
+            </div>
+
+            <div id="todayStudyList"></div>
+
+            <a href="study-planner.html"
+               class="btn btn-primary">
+
+                + Add Study Task
+
+            </a>
+
+        </section>
+
+
+        
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Today's Classes 🏫</h2>
+
+                <p>
+                    Check your class schedule.
+                </p>
+
+            </div>
+
+            <div id="todayClassList"></div>
+
+            <a href="class-routine.html"
+               class="btn btn-outline">
+
+                View Full Routine
+
+            </a>
+
+        </section>
+
+
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Daily Essentials 🌸</h2>
+
+                <p>
+                    Take care of your everyday life.
+                </p>
+
+            </div>
+
+            <div class="essentials-grid">
+
+
+                <!-- Weather -->
+
+                <a href="weather.html"
+                   class="essential-card cream-card">
+
+                    <div class="academic-icon">🌤️</div>
+
+                    <h3>Weather</h3>
+
+                    <p>Check today's weather.</p>
+
+                </a>
+
+
+                <!-- Prayer Time -->
+
+                <a href="prayer-time.html"
+                   class="essential-card mint-card">
+
+                    <div class="academic-icon">🕌</div>
+
+                    <h3>Prayer Time</h3>
+
+                    <p>View daily prayer times.</p>
+
+                </a>
+
+
+                <!-- Water Reminder -->
+
+                <a href="water-reminder.html"
+                   class="essential-card blue-card">
+
+                    <div class="academic-icon">💧</div>
+
+                    <h3>Water Reminder</h3>
+
+                    <p>Remember to stay hydrated.</p>
+
+                </a>
+
+
+                <!-- Smart Reminder -->
+
+                <a href="reminder.html"
+                   class="essential-card pink-card">
+
+                    <div class="academic-icon">🔔</div>
+
+                    <h3>Smart Reminder</h3>
+
+                    <p>Never forget important events.</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        
+        <footer class="dashboard-footer">
+
+            <p>
+                🌷 Plan. Focus. Grow. Bloom.
+            </p>
+
+            <p>
+
+                &copy; 2026 TaskBloom | Made with ♡
+
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="student.js"></script>
+
+</body>
+
+</html>

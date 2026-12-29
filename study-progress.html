@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Progress | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="student.html" class="back-home">
+            ← Back to Dashboard
+        </a>
+
+    </header>
+
+
+    <main class="feature-main">
+
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE GROWTH JOURNEY ✨
+                </p>
+
+                <h1>My Study Progress 📈</h1>
+
+                <p>
+                    Every minute of learning matters.
+                </p>
+
+                <p class="welcome-motivation">
+                    Keep growing,
+                    <span id="progressStudentName">Student</span>! ♡
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                📊🌷
+            </div>
+
+        </section>
+
+
+        <!-- 3. STUDY STATISTICS -->
+
+        <section class="stats-container">
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Today's Study Time</h3>
+
+                <p id="progressTodayTime">0 min</p>
+
+            </article>
+
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">⏳</div>
+
+                <h3>Weekly Study Time</h3>
+
+                <p id="progressWeeklyTime">0 min</p>
+
+            </article>
+
+
+            <article class="dashboard-stat mint-card">
+
+                <div class="stat-icon">🗓️</div>
+
+                <h3>Monthly Study Time</h3>
+
+                <p id="progressMonthlyTime">0 min</p>
+
+            </article>
+
+
+            <article class="dashboard-stat cream-card">
+
+                <div class="stat-icon">✅</div>
+
+                <h3>Completed Study Tasks</h3>
+
+                <p id="progressCompletedTasks">0 / 0</p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 4. DAILY STUDY TARGET -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>My Daily Study Target 🎯</h2>
+
+                <p>
+                    Set your daily study goal and
+                    track your progress.
+                </p>
+
+            </div>
+
+
+            <!-- Set Daily Target -->
+
+            <form id="studyTargetForm"
+                  class="study-target-form">
+
+                <div class="form-group">
+
+                    <label for="dailyTarget">
+                        Daily Target (Minutes)
+                    </label>
+
+                    <input type="number"
+                           id="dailyTarget"
+                           min="1"
+                           max="1440"
+                           step="1"
+                           value="120"
+                           required>
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-primary"
+                        id="saveTargetBtn"
+                        disabled>
+
+                    Save Target
+
+                </button>
+
+            </form>
+
+            <p id="targetMessage"
+               class="dashboard-message"
+               aria-live="polite"></p>
+
+
+            <!-- Circular Progress -->
+
+            <div class="target-progress-container">
+
+                <div class="study-progress-circle">
+
+                    <svg viewBox="0 0 260 260"
+                         aria-hidden="true">
+
+                        <circle class="progress-track"
+                                cx="130"
+                                cy="130"
+                                r="110">
+                        </circle>
+
+                        <circle id="dailyProgressRing"
+                                class="progress-ring"
+                                cx="130"
+                                cy="130"
+                                r="110">
+                        </circle>
+
+                    </svg>
+
+                    <div class="progress-circle-content">
+
+                        <span>🌷</span>
+
+                        <h2 id="dailyStudyPercentage">
+                            0%
+                        </h2>
+
+                        <p>DAILY TARGET</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="target-progress-details">
+
+                    <h2 id="studyTargetSummary">
+                        0 / 120 minutes
+                    </h2>
+
+                    <p id="remainingStudyTime">
+                        120 minutes remaining
+                    </p>
+
+                    <p id="studyMotivation">
+                        Every little step counts! 🌱
+                    </p>
+
+                    <a href="study-timer.html"
+                       class="btn btn-primary">
+
+                        ▶ Start Studying
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. WEEKLY STUDY CHART -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Weekly Study Report 📊</h2>
+
+                <p>
+                    Your study time over the last seven days.
+                </p>
+
+            </div>
+
+            <div id="weeklyStudyChart"
+                 class="study-weekly-chart">
+            </div>
+
+            <div class="weekly-study-summary">
+
+                <p>
+                    Total Study Time:
+                    <strong id="weeklyTotal">0 min</strong>
+                </p>
+
+                <p>
+                    Daily Average:
+                    <strong id="weeklyAverage">0 min</strong>
+                </p>
+
+                <p>
+                    Most Productive Day:
+                    <strong id="bestStudyDay">None</strong>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. MONTHLY STUDY REPORT -->
+
+        <section class="dashboard-card">
+
+            <h2>Monthly Study Report 🗓️</h2>
+
+            <p id="currentStudyMonth"></p>
+
+            <div class="planner-stats monthly-study-stats">
+
+                <article class="dashboard-stat lavender-card">
+
+                    <h3>Total Study Time</h3>
+
+                    <p id="monthlyTotal">0 min</p>
+
+                </article>
+
+                <article class="dashboard-stat mint-card">
+
+                    <h3>Active Study Days</h3>
+
+                    <p id="monthlyActiveDays">0</p>
+
+                </article>
+
+                <article class="dashboard-stat pink-card">
+
+                    <h3>Daily Average</h3>
+
+                    <p id="monthlyAverage">0 min</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 7. SUBJECT-WISE PROGRESS -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Subject-wise Progress 📚</h2>
+
+                <p>
+                    Compare your planned and actual study time.
+                </p>
+
+            </div>
+
+            <div id="subjectProgressList"></div>
+
+        </section>
+
+
+        <!-- 8. TASK COMPLETION REPORT -->
+
+        <section class="dashboard-card">
+
+            <h2>Study Task Completion ✅</h2>
+
+            <div class="task-report-grid">
+
+                <article class="dashboard-stat lavender-card">
+
+                    <h3>Total Study Tasks</h3>
+
+                    <p id="reportTotalTasks">0</p>
+
+                </article>
+
+                <article class="dashboard-stat mint-card">
+
+                    <h3>Completed Tasks</h3>
+
+                    <p id="reportCompletedTasks">0</p>
+
+                </article>
+
+                <article class="dashboard-stat pink-card">
+
+                    <h3>Pending Tasks</h3>
+
+                    <p id="reportPendingTasks">0</p>
+
+                </article>
+
+            </div>
+
+            <div class="plan-progress-label">
+
+                <span>Overall Task Completion</span>
+
+                <span id="taskCompletionPercentage">
+                    0%
+                </span>
+
+            </div>
+
+            <progress id="taskCompletionBar"
+                      class="study-progress-bar"
+                      value="0"
+                      max="100">
+            </progress>
+
+        </section>
+
+
+        <!-- 9. SESSION STATISTICS -->
+
+        <section class="dashboard-card">
+
+            <h2>Study Session Statistics ⏱️</h2>
+
+            <div class="task-report-grid">
+
+                <article class="dashboard-stat mint-card">
+
+                    <h3>Successful Sessions</h3>
+
+                    <p id="reportSuccessful">0</p>
+
+                </article>
+
+                <article class="dashboard-stat cream-card">
+
+                    <h3>Interrupted Sessions</h3>
+
+                    <p id="reportInterrupted">0</p>
+
+                </article>
+
+                <article class="dashboard-stat pink-card">
+
+                    <h3>Finished Early</h3>
+
+                    <p id="reportFinished">0</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 10. STUDY SESSION HISTORY -->
+
+        <section class="dashboard-card">
+
+            <div class="planner-list-heading">
+
+                <div>
+
+                    <h2>Study Session History 📖</h2>
+
+                    <p>
+                        Review your previous study sessions.
+                    </p>
+
+                </div>
+
+                <div class="planner-filter">
+
+                    <label for="historyFilter">
+                        Filter History
+                    </label>
+
+                    <select id="historyFilter">
+
+                        <option value="all">
+                            All Time
+                        </option>
+
+                        <option value="today">
+                            Today
+                        </option>
+
+                        <option value="week">
+                            Last 7 Days
+                        </option>
+
+                        <option value="month">
+                            This Month
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <p id="filteredHistorySummary"
+               class="history-summary">
+            </p>
+
+
+            <div class="table-container">
+
+                <table class="dashboard-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Date</th>
+                            <th>Subject</th>
+                            <th>Topic</th>
+                            <th>Task Target</th>
+                            <th>Actual Time</th>
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="progressHistoryList">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- 11. PAGE NAVIGATION -->
+
+        <section class="study-progress-link">
+
+            <h2>Keep blooming! 🌸</h2>
+
+            <p>
+                Your future is built one focused minute at a time.
+            </p>
+
+            <div class="timer-navigation">
+
+                <a href="study-planner.html"
+                   class="btn btn-primary">
+
+                    📚 Study Planner
+
+                </a>
+
+                <a href="study-timer.html"
+                   class="btn btn-outline">
+
+                    ⏱️ Study Timer
+
+                </a>
+
+                <a href="student.html"
+                   class="btn btn-outline">
+
+                    Dashboard
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>🌷 Learn. Focus. Grow. Bloom.</p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="study-progress.js"></script>
+
+</body>
+
+</html>

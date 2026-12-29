@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Timer | TaskBloom</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard-page">
+
+    <!-- 1. HEADER -->
+
+    <header class="feature-header">
+
+        <a href="student.html" class="logo">
+            🌷 TaskBloom
+        </a>
+
+        <a href="study-planner.html" class="back-home">
+            ← Back to Study Planner
+        </a>
+
+    </header>
+
+
+    <main class="feature-main timer-page">
+
+
+        <!-- 2. WELCOME BANNER -->
+
+        <section class="welcome-banner">
+
+            <div>
+
+                <p class="small-heading">
+                    YOUR LITTLE FOCUS SPACE ✨
+                </p>
+
+                <h1>Time to Study! 📚</h1>
+
+                <p>
+                    Less distraction, more dedication.
+                </p>
+
+                <p class="welcome-motivation">
+
+                    You can do it,
+                    <span id="timerStudentName">Student</span>! ♡
+
+                </p>
+
+            </div>
+
+            <div class="welcome-emoji">
+                ⏳🌷
+            </div>
+
+        </section>
+
+
+        <!-- 3. STUDY TIMER CARD -->
+
+        <section class="dashboard-card study-timer-card">
+
+
+            <!-- Select Study Task -->
+
+            <div class="timer-task-selection">
+
+                <label for="selectStudyTask">
+                    Select Study Task
+                </label>
+
+                <select id="selectStudyTask" disabled>
+
+                    <option value="">
+                        Choose a study task
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Selected Task Details -->
+
+            <div class="selected-study-info">
+
+                <p class="small-heading">
+                    CURRENT STUDY TASK
+                </p>
+
+                <h2 id="selectedSubject">
+                    Select a Subject 📚
+                </h2>
+
+                <p id="selectedTopic">
+                    Choose your study task to begin.
+                </p>
+
+                <p id="selectedDuration">
+                    Target: 0 minutes
+                </p>
+
+                <p id="previousStudyTime">
+                    Previously studied: 0 minutes
+                </p>
+
+            </div>
+
+
+            <!-- 4. CIRCULAR COUNTDOWN TIMER -->
+
+            <div class="timer-circle">
+
+                <svg viewBox="0 0 260 260"
+                     aria-hidden="true">
+
+                    <!-- Background Circle -->
+
+                    <circle class="timer-track"
+                            cx="130"
+                            cy="130"
+                            r="110">
+
+                    </circle>
+
+
+                    <!-- Progress Circle -->
+
+                    <circle id="timerRing"
+                            class="timer-ring"
+                            cx="130"
+                            cy="130"
+                            r="110">
+
+                    </circle>
+
+                </svg>
+
+
+                <!-- Timer Text -->
+
+                <div class="timer-circle-content">
+
+                    <div class="timer-flower">
+                        🌷
+                    </div>
+
+                    <h2 id="studyTimerDisplay">
+                        00:00
+                    </h2>
+
+                    <p>TIME REMAINING</p>
+
+                    <span id="timerPercentage">
+                        0% completed
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- 5. TIMER BUTTONS -->
+
+            <div class="study-timer-buttons">
+
+                <button type="button"
+                        id="startStudyBtn"
+                        class="btn btn-primary"
+                        disabled>
+
+                    ▶ Start
+
+                </button>
+
+                <button type="button"
+                        id="pauseStudyBtn"
+                        class="btn btn-outline"
+                        disabled>
+
+                    Ⅱ Pause
+
+                </button>
+
+                <button type="button"
+                        id="resetStudyBtn"
+                        class="btn timer-reset-btn"
+                        disabled>
+
+                    ↻ Reset
+
+                </button>
+
+            </div>
+
+
+            <!-- Timer Status -->
+
+            <p id="timerMessage"
+               class="dashboard-message"
+               aria-live="polite">
+
+                Select a study task to start.
+
+            </p>
+
+
+            <!-- Complete Study Task -->
+
+            <button type="button"
+                    id="completeStudyBtn"
+                    class="btn complete-study-btn"
+                    disabled>
+
+                ✓ Finish Study Task
+
+            </button>
+
+
+            <!-- Focus Warning -->
+
+            <div class="focus-warning">
+
+                <p>
+                    ⚠️ Stay on this page while studying.
+                </p>
+
+                <p>
+                    Switching browser tabs will interrupt
+                    your running study session.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. TODAY'S STUDY STATISTICS -->
+
+        <section class="timer-stats">
+
+            <article class="dashboard-stat lavender-card">
+
+                <div class="stat-icon">📚</div>
+
+                <h3>Today's Study Time</h3>
+
+                <p id="todayTotalStudy">
+                    0 min
+                </p>
+
+            </article>
+
+
+            <article class="dashboard-stat pink-card">
+
+                <div class="stat-icon">🎯</div>
+
+                <h3>Successful Sessions Today</h3>
+
+                <p id="successfulSessions">
+                    0
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- 7. RECENT STUDY HISTORY -->
+
+        <section class="dashboard-card">
+
+            <div class="dashboard-section-heading">
+
+                <h2>Recent Study Sessions 📖</h2>
+
+                <p>
+                    Every focused minute counts.
+                </p>
+
+            </div>
+
+            <div class="table-container">
+
+                <table class="dashboard-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Subject</th>
+                            <th>Topic</th>
+                            <th>Study Time</th>
+                            <th>Status</th>
+                            <th>Date</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="studyHistoryList">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- 8. PAGE NAVIGATION -->
+
+        <section class="study-progress-link">
+
+            <h2>See how far you've come! 🌱</h2>
+
+            <p>
+                Check your study hours and learning progress.
+            </p>
+
+            <div class="timer-navigation">
+
+                <a href="study-progress.html"
+                   class="btn btn-primary">
+
+                    📈 View Study Progress
+
+                </a>
+
+                <a href="student.html"
+                   class="btn btn-outline">
+
+                    Back to Dashboard
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <p>
+                🌷 Focus. Learn. Grow. Bloom.
+            </p>
+
+            <p>
+                &copy; 2026 TaskBloom | Made with ♡
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="study-timer.js"></script>
+
+</body>
+
+</html>

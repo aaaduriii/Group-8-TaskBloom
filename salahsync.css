@@ -1,0 +1,545 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #f5f1ff, #fceffa, #eff2ff);
+    color: #51476b;
+    min-height: 100vh;
+}
+
+.salah-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 25px 50px;
+}
+
+.salah-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    color: #8975ad;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.salah-header a {
+    text-decoration: none;
+    color: #81729d;
+    letter-spacing: 0;
+}
+
+.salah-welcome {
+    background: linear-gradient(120deg, #e4d9ff, #f7dff0);
+    border-radius: 24px;
+    padding: 32px 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(110, 83, 150, 0.08);
+}
+
+.salah-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    color: #927caf;
+    margin-bottom: 8px;
+}
+
+.salah-welcome h1 {
+    font-size: 34px;
+    color: #66517f;
+    margin-bottom: 7px;
+}
+
+.salah-welcome p:last-child {
+    color: #81718f;
+    font-size: 13px;
+}
+
+.salah-decoration {
+    font-size: 65px;
+}
+
+.salah-date-card {
+    background: white;
+    border: 1px solid #eee6f7;
+    padding: 22px 25px;
+    border-radius: 18px;
+    margin-bottom: 18px;
+}
+
+.salah-date-card p:first-child {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    color: #a18cb8;
+}
+
+.salah-date-card h2 {
+    color: #6f5b8c;
+    font-size: 21px;
+    margin: 7px 0;
+}
+
+.salah-date-card p:last-child {
+    font-size: 12px;
+    color: #a095ad;
+}
+
+.next-prayer-card {
+    background: linear-gradient(120deg, #756092, #9479b5);
+    color: white;
+    text-align: center;
+    border-radius: 22px;
+    padding: 27px 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 9px 24px rgba(105, 79, 137, 0.16);
+}
+
+.next-prayer-card p:first-child {
+    font-size: 11px;
+    letter-spacing: 3px;
+    opacity: 0.8;
+    font-weight: 900;
+}
+
+.next-prayer-card h2 {
+    font-size: 29px;
+    margin: 8px 0;
+}
+
+.next-prayer-card p:last-child {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.prayer-progress {
+    background: white;
+    border: 1px solid #eee6f7;
+    border-radius: 20px;
+    padding: 23px;
+    margin-bottom: 30px;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.progress-heading h2 {
+    font-size: 18px;
+    color: #705b8c;
+}
+
+.progress-heading strong {
+    color: #a17dbd;
+    font-size: 17px;
+}
+
+.progress-track {
+    height: 12px;
+    background: #f0eaf7;
+    border-radius: 20px;
+    margin: 17px 0 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #ad91d4, #e3a9ce);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#progressMessage {
+    font-size: 12px;
+    color: #9b8eaa;
+}
+
+.prayer-list h2 {
+    font-size: 21px;
+    color: #705b8c;
+    margin-bottom: 17px;
+}
+
+.prayer-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    border: 1px solid #eee6f7;
+    border-radius: 17px;
+    padding: 17px 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 15px rgba(100, 80, 130, 0.04);
+    transition: 0.2s;
+}
+
+.prayer-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(100, 80, 130, 0.09);
+}
+
+.prayer-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #f4edff;
+    border-radius: 14px;
+    font-size: 23px;
+}
+
+.prayer-info {
+    flex: 1;
+}
+
+.prayer-info h3 {
+    font-size: 16px;
+    color: #6c5b83;
+}
+
+.prayer-info p {
+    font-size: 11px;
+    color: #a297af;
+    margin-top: 3px;
+}
+
+.prayer-card > strong {
+    font-size: 15px;
+    color: #8872a6;
+    min-width: 85px;
+    text-align: center;
+}
+
+.prayer-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #89749f;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.prayer-check input {
+    width: 17px;
+    height: 17px;
+    accent-color: #a486ca;
+    cursor: pointer;
+}
+
+.prayer-card.completed {
+    background: #f8f4ff;
+    border-color: #d9c8ee;
+}
+
+.prayer-card.completed .prayer-info h3 {
+    color: #9b83b7;
+}
+
+.salah-footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #a095b2;
+    font-size: 12px;
+}
+
+@media (max-width: 550px) {
+    .salah-container {
+        padding: 20px 14px 35px;
+    }
+
+    .salah-welcome {
+        padding: 25px 20px;
+    }
+
+    .salah-welcome h1 {
+        font-size: 27px;
+    }
+
+    .salah-decoration {
+        font-size: 43px;
+    }
+
+    .prayer-card {
+        gap: 9px;
+        padding: 14px 10px;
+    }
+
+    .prayer-card > strong {
+        min-width: 65px;
+        font-size: 13px;
+    }
+
+    .prayer-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .prayer-check {
+        font-size: 10px;
+    }
+}
+
+/* ===== COMPACT SALAHSYNC LAYOUT ===== */
+
+.salah-container {
+    max-width: 850px;
+    padding: 16px 20px 25px;
+}
+
+.salah-header {
+    margin-bottom: 16px;
+}
+
+.salah-welcome {
+    padding: 19px 25px;
+    margin-bottom: 14px;
+    border-radius: 19px;
+}
+
+.salah-welcome h1 {
+    font-size: 27px;
+}
+
+.salah-decoration {
+    font-size: 45px;
+}
+
+.salah-date-card {
+    padding: 14px 20px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+}
+
+.salah-date-card h2 {
+    font-size: 18px;
+    margin: 4px 0;
+}
+
+.next-prayer-card {
+    padding: 17px 20px;
+    margin-bottom: 14px;
+    border-radius: 17px;
+}
+
+.next-prayer-card h2 {
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+.prayer-progress {
+    padding: 15px 19px;
+    margin-bottom: 18px;
+    border-radius: 16px;
+}
+
+.progress-track {
+    margin: 10px 0 7px;
+    height: 9px;
+}
+
+.prayer-list h2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.prayer-card {
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    gap: 12px;
+    border-radius: 13px;
+}
+
+.prayer-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+    border-radius: 11px;
+}
+
+.prayer-info h3 {
+    font-size: 14px;
+}
+
+.prayer-info p {
+    font-size: 10px;
+}
+
+.prayer-card > strong {
+    font-size: 13px;
+}
+
+.prayer-check {
+    font-size: 11px;
+}
+
+.salah-footer {
+    margin-top: 18px;
+}
+
+/* Smaller screens */
+@media (max-width: 550px) {
+    .salah-container {
+        padding: 13px 12px 20px;
+    }
+
+    .salah-welcome {
+        padding: 17px;
+    }
+
+    .salah-welcome h1 {
+        font-size: 23px;
+    }
+
+    .salah-decoration {
+        font-size: 35px;
+    }
+
+    .prayer-card {
+        padding: 9px;
+        gap: 7px;
+    }
+}
+
+/* ===== CUTE PASTEL BOX DESIGN ===== */
+
+.salah-container {
+    max-width: 900px;
+}
+
+/* Welcome box */
+.salah-welcome {
+    background: linear-gradient(120deg, #eadfff, #ffe5f2);
+    border: 1px solid #ead8f5;
+    box-shadow: 0 5px 18px rgba(160, 130, 190, 0.10);
+}
+
+/* Date box */
+.salah-date-card {
+    background: #ffffff;
+    border: 2px solid #eee3ff;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(160, 130, 190, 0.07);
+}
+
+/* Next prayer cute box */
+.next-prayer-card {
+    background: linear-gradient(135deg, #927bb5, #b39acb);
+    border: 3px solid #d9c8ec;
+    border-radius: 22px;
+    box-shadow: 0 7px 18px rgba(125, 96, 157, 0.15);
+}
+
+/* Progress box */
+.prayer-progress {
+    background: linear-gradient(135deg, #fff8fc, #f4f0ff);
+    border: 2px solid #f0e2f5;
+    border-radius: 20px;
+}
+
+/* Two-column prayer boxes */
+.prayer-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.prayer-list h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 2px;
+}
+
+.prayer-card {
+    min-width: 0;
+    margin: 0;
+    padding: 13px;
+    flex-wrap: wrap;
+    border: 2px solid #eee5fa;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(130, 105, 160, 0.07);
+    transition: 0.2s ease;
+}
+
+.prayer-card:nth-of-type(2) {
+    background: #fff5f8;
+    border-color: #f7dce8;
+}
+
+.prayer-card:nth-of-type(3) {
+    background: #f5f4ff;
+    border-color: #e3def8;
+}
+
+.prayer-card:nth-of-type(4) {
+    background: #f1f8ff;
+    border-color: #dceafa;
+}
+
+.prayer-card:nth-of-type(5) {
+    background: #fff8ed;
+    border-color: #f5e7ce;
+}
+
+.prayer-card:nth-of-type(6) {
+    background: #f5f1ff;
+    border-color: #e6dcf7;
+}
+
+.prayer-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(130, 105, 160, 0.12);
+}
+
+.prayer-icon {
+    border-radius: 13px;
+    background: rgba(255,255,255,0.8);
+}
+
+.prayer-card > strong {
+    min-width: auto;
+    font-size: 14px;
+}
+
+.prayer-info {
+    min-width: 65px;
+}
+
+.prayer-check {
+    margin-left: auto;
+    padding: 6px 9px;
+    background: rgba(255,255,255,0.75);
+    border-radius: 20px;
+}
+
+.prayer-card.completed {
+    background: #f0fff5 !important;
+    border-color: #bce8cb;
+}
+
+/* Mobile layout */
+@media (max-width: 550px) {
+    .prayer-list {
+        grid-template-columns: 1fr;
+    }
+
+    .prayer-card {
+        padding: 11px;
+    }
+}
